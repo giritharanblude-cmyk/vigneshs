@@ -1,204 +1,23 @@
 {
-  "generated_at": "2026-11-27T22:16:10.285437",
+  "generated_at": "2026-11-28T21:13:46.297667",
   "total_skills": 31,
   "emerging_skills": 4,
-  "increasing_skills": 6,
-  "declining_skills": 2,
-  "new_evidence_items": 51,
-  "sources_analyzed": 116,
+  "increasing_skills": 7,
+  "declining_skills": 4,
+  "new_evidence_items": 43,
+  "sources_analyzed": 89,
   "industries_tracked": 7,
   "countries_tracked": 2,
   "trends": [
-    {
-      "skill_id": "collaboration",
-      "skill_name": "Collaboration",
-      "yoy_growth": null,
-      "mom_growth": null,
-      "rolling_12m_change": null,
-      "skill_share": 23.333333333333332,
-      "share_change": null,
-      "emerging_score": 0.6674,
-      "confidence": "high",
-      "evidence_type": "calculated",
-      "source_count": 6,
-      "sources": [
-        {
-          "source_id": "81aecfdd63b409e8",
-          "organization": "arXiv CS.AI",
-          "title": "Collaborative Language Models for Semantic IoT Data Processing: Validation through Zero-Shot Human Activity Recognition",
-          "url": "https://arxiv.org/abs/2611.33411",
-          "publication_date": "2026-11-27",
-          "source_tier": 2
-        },
-        {
-          "source_id": "fb4d2d7dd70f63ba",
-          "organization": "arXiv CS.AI",
-          "title": "FIG-MAC: A Fine-grained Inspiration Graph Empowered Multi-Agent Collaboration for Automated Scientific Hypothesis Generation",
-          "url": "https://arxiv.org/abs/2611.33563",
-          "publication_date": "2026-11-27",
-          "source_tier": 2
-        },
-        {
-          "source_id": "7f87a6cc2629d3b3",
-          "organization": "IEEE Spectrum AI",
-          "title": "Meet Shepherd, the Meta-Agent Keeping Rogue AI in Check",
-          "url": "https://spectrum.ieee.org/ai-agent-manager",
-          "publication_date": "2026-11-19",
-          "source_tier": 2
-        },
-        {
-          "source_id": "e414906e589fbb6b",
-          "organization": "IEEE Spectrum AI",
-          "title": "Will AI Coding Eat Video Game Engines?",
-          "url": "https://spectrum.ieee.org/epic-games-unreal-engine-ai",
-          "publication_date": "2026-11-18",
-          "source_tier": 2
-        },
-        {
-          "source_id": "b963043e10f90f2d",
-          "organization": "IEEE Spectrum AI",
-          "title": "IEEE Celebrates 10 Years of Incorporating Ethics Into AI Systems",
-          "url": "https://spectrum.ieee.org/ieee-ethics-ai-systems",
-          "publication_date": "2026-11-17",
-          "source_tier": 2
-        },
-        {
-          "source_id": "c373df9e2eb76bad",
-          "organization": "IEEE Spectrum AI",
-          "title": "Systems Thinking Is Vital in the Age of AI",
-          "url": "https://spectrum.ieee.org/systems-thinking-vital-in-ai",
-          "publication_date": "2026-10-28",
-          "source_tier": 2
-        }
-      ]
-    },
-    {
-      "skill_id": "presentation",
-      "skill_name": "Presentation",
-      "yoy_growth": null,
-      "mom_growth": null,
-      "rolling_12m_change": null,
-      "skill_share": 21.666666666666668,
-      "share_change": null,
-      "emerging_score": 0.6614,
-      "confidence": "high",
-      "evidence_type": "calculated",
-      "source_count": 7,
-      "sources": [
-        {
-          "source_id": "d04be960d3f36147",
-          "organization": "arXiv CS.AI",
-          "title": "The Platonic Representation Hypothesis in Jacobian-Space: Language and Vision Models Agree Approximately Up to a Rotation",
-          "url": "https://arxiv.org/abs/2611.33304",
-          "publication_date": "2026-11-27",
-          "source_tier": 2
-        },
-        {
-          "source_id": "76f6a573b7065539",
-          "organization": "arXiv CS.AI",
-          "title": "Brand Recall and Category Accuracy in Language Models: An Audit of 1,000 B2B SaaS Brands",
-          "url": "https://arxiv.org/abs/2611.33322",
-          "publication_date": "2026-11-27",
-          "source_tier": 2
-        },
-        {
-          "source_id": "fb4d2d7dd70f63ba",
-          "organization": "arXiv CS.AI",
-          "title": "FIG-MAC: A Fine-grained Inspiration Graph Empowered Multi-Agent Collaboration for Automated Scientific Hypothesis Generation",
-          "url": "https://arxiv.org/abs/2611.33563",
-          "publication_date": "2026-11-27",
-          "source_tier": 2
-        },
-        {
-          "source_id": "7533e4968248f837",
-          "organization": "arXiv CS.AI",
-          "title": "Learning from Natural Images Untangles Number Sense",
-          "url": "https://arxiv.org/abs/2611.33615",
-          "publication_date": "2026-11-27",
-          "source_tier": 2
-        },
-        {
-          "source_id": "b7833b9b335f3528",
-          "organization": "arXiv CS.AI",
-          "title": "Controllable CAD Generation and Interactive Editing of Fluid Rotors",
-          "url": "https://arxiv.org/abs/2611.33617",
-          "publication_date": "2026-11-27",
-          "source_tier": 2
-        },
-        {
-          "source_id": "f1d5cd7c2f5446f7",
-          "organization": "IEEE Spectrum AI",
-          "title": "Why Does Voice AI Still Struggle With Kenyans\u2019 Speech?",
-          "url": "https://spectrum.ieee.org/swahili-speech-recognition",
-          "publication_date": "2026-11-24",
-          "source_tier": 2
-        },
-        {
-          "source_id": "3ece93459cb08836",
-          "organization": "IEEE Spectrum AI",
-          "title": "How a Kenyan Startup Is Rethinking AI for Small Businesses",
-          "url": "https://spectrum.ieee.org/ai-small-business-mobile-money-startup",
-          "publication_date": "2026-11-03",
-          "source_tier": 2
-        }
-      ]
-    },
-    {
-      "skill_id": "decision_making",
-      "skill_name": "Decision-Making",
-      "yoy_growth": null,
-      "mom_growth": null,
-      "rolling_12m_change": null,
-      "skill_share": 15.0,
-      "share_change": null,
-      "emerging_score": 0.6287,
-      "confidence": "medium",
-      "evidence_type": "calculated",
-      "source_count": 4,
-      "sources": [
-        {
-          "source_id": "a80832cf4006afb9",
-          "organization": "arXiv CS.AI",
-          "title": "Confidence scores for gated automation of large language models",
-          "url": "https://arxiv.org/abs/2611.33394",
-          "publication_date": "2026-11-27",
-          "source_tier": 2
-        },
-        {
-          "source_id": "360a5cf008ebe7bc",
-          "organization": "IEEE Spectrum AI",
-          "title": "AI Companies Develop Decision Models to Avoid Hallucinations",
-          "url": "https://spectrum.ieee.org/typesafe-ai-hallucination-decision-models",
-          "publication_date": "2026-11-16",
-          "source_tier": 2
-        },
-        {
-          "source_id": "8077b9769aaeefde",
-          "organization": "IEEE Spectrum AI",
-          "title": "AI Agents Are Testing the Limits of Zero-Trust Security",
-          "url": "https://spectrum.ieee.org/zero-trust-agentic-ai-architecture",
-          "publication_date": "2026-11-09",
-          "source_tier": 2
-        },
-        {
-          "source_id": "d69e8da016f45a58",
-          "organization": "Bing",
-          "title": "Lilly Endowment's $12 million grant will benefit AI education at BSU",
-          "url": "https://www.msn.com/en-us/news/other/lilly-endowments-12-million-grant-will-benefit-ai-education-at-bsu/ar-AA2idHHN",
-          "publication_date": "2026-11-25",
-          "source_tier": 4
-        }
-      ]
-    },
     {
       "skill_id": "leadership",
       "skill_name": "Leadership",
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 10.0,
+      "skill_share": 11.538461538461538,
       "share_change": null,
-      "emerging_score": 0.6271,
+      "emerging_score": 0.627,
       "confidence": "medium",
       "evidence_type": "calculated",
       "source_count": 4,
@@ -238,17 +57,126 @@
       ]
     },
     {
+      "skill_id": "decision_making",
+      "skill_name": "Decision-Making",
+      "yoy_growth": null,
+      "mom_growth": null,
+      "rolling_12m_change": null,
+      "skill_share": 15.384615384615385,
+      "share_change": null,
+      "emerging_score": 0.6207,
+      "confidence": "medium",
+      "evidence_type": "calculated",
+      "source_count": 3,
+      "sources": [
+        {
+          "source_id": "360a5cf008ebe7bc",
+          "organization": "IEEE Spectrum AI",
+          "title": "AI Companies Develop Decision Models to Avoid Hallucinations",
+          "url": "https://spectrum.ieee.org/typesafe-ai-hallucination-decision-models",
+          "publication_date": "2026-11-16",
+          "source_tier": 2
+        },
+        {
+          "source_id": "8077b9769aaeefde",
+          "organization": "IEEE Spectrum AI",
+          "title": "AI Agents Are Testing the Limits of Zero-Trust Security",
+          "url": "https://spectrum.ieee.org/zero-trust-agentic-ai-architecture",
+          "publication_date": "2026-11-09",
+          "source_tier": 2
+        },
+        {
+          "source_id": "d69e8da016f45a58",
+          "organization": "Bing",
+          "title": "Lilly Endowment's $12 million grant will benefit AI education at BSU",
+          "url": "https://www.msn.com/en-us/news/other/lilly-endowments-12-million-grant-will-benefit-ai-education-at-bsu/ar-AA2idHHN",
+          "publication_date": "2026-11-25",
+          "source_tier": 4
+        }
+      ]
+    },
+    {
+      "skill_id": "presentation",
+      "skill_name": "Presentation",
+      "yoy_growth": null,
+      "mom_growth": null,
+      "rolling_12m_change": null,
+      "skill_share": 13.461538461538462,
+      "share_change": null,
+      "emerging_score": 0.6163,
+      "confidence": "high",
+      "evidence_type": "calculated",
+      "source_count": 2,
+      "sources": [
+        {
+          "source_id": "f1d5cd7c2f5446f7",
+          "organization": "IEEE Spectrum AI",
+          "title": "Why Does Voice AI Still Struggle With Kenyans\u2019 Speech?",
+          "url": "https://spectrum.ieee.org/swahili-speech-recognition",
+          "publication_date": "2026-11-24",
+          "source_tier": 2
+        },
+        {
+          "source_id": "3ece93459cb08836",
+          "organization": "IEEE Spectrum AI",
+          "title": "How a Kenyan Startup Is Rethinking AI for Small Businesses",
+          "url": "https://spectrum.ieee.org/ai-small-business-mobile-money-startup",
+          "publication_date": "2026-11-03",
+          "source_tier": 2
+        }
+      ]
+    },
+    {
+      "skill_id": "collaboration",
+      "skill_name": "Collaboration",
+      "yoy_growth": null,
+      "mom_growth": null,
+      "rolling_12m_change": null,
+      "skill_share": 13.461538461538462,
+      "share_change": null,
+      "emerging_score": 0.5863,
+      "confidence": "high",
+      "evidence_type": "calculated",
+      "source_count": 3,
+      "sources": [
+        {
+          "source_id": "7f87a6cc2629d3b3",
+          "organization": "IEEE Spectrum AI",
+          "title": "Meet Shepherd, the Meta-Agent Keeping Rogue AI in Check",
+          "url": "https://spectrum.ieee.org/ai-agent-manager",
+          "publication_date": "2026-11-19",
+          "source_tier": 2
+        },
+        {
+          "source_id": "e414906e589fbb6b",
+          "organization": "IEEE Spectrum AI",
+          "title": "Will AI Coding Eat Video Game Engines?",
+          "url": "https://spectrum.ieee.org/epic-games-unreal-engine-ai",
+          "publication_date": "2026-11-18",
+          "source_tier": 2
+        },
+        {
+          "source_id": "b963043e10f90f2d",
+          "organization": "IEEE Spectrum AI",
+          "title": "IEEE Celebrates 10 Years of Incorporating Ethics Into AI Systems",
+          "url": "https://spectrum.ieee.org/ieee-ethics-ai-systems",
+          "publication_date": "2026-11-17",
+          "source_tier": 2
+        }
+      ]
+    },
+    {
       "skill_id": "communication",
       "skill_name": "Communication",
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 5.0,
+      "skill_share": 7.6923076923076925,
       "share_change": null,
-      "emerging_score": 0.4264,
-      "confidence": "high",
+      "emerging_score": 0.4776,
+      "confidence": "medium",
       "evidence_type": "calculated",
-      "source_count": 2,
+      "source_count": 3,
       "sources": [
         {
           "source_id": "7d321100ff62c45c",
@@ -265,6 +193,61 @@
           "url": "https://spectrum.ieee.org/optical-computing-ai",
           "publication_date": "2026-11-17",
           "source_tier": 2
+        },
+        {
+          "source_id": "0bee8559834ba18f",
+          "organization": "Bing",
+          "title": "Learning & Development Leaders Say AI Is Degrading Employees\u2019 Human Skills, General Assembly Research Finds",
+          "url": "https://www.usatoday.com/press-release/story/58356/learning-development-leaders-say-ai-is-degrading-employees-human-skills-general-assembly-research-finds/",
+          "publication_date": "2026-11-16",
+          "source_tier": 4
+        }
+      ]
+    },
+    {
+      "skill_id": "ai_literacy",
+      "skill_name": "AI Literacy",
+      "yoy_growth": null,
+      "mom_growth": null,
+      "rolling_12m_change": null,
+      "skill_share": 7.6923076923076925,
+      "share_change": null,
+      "emerging_score": 0.3857,
+      "confidence": "low",
+      "evidence_type": "calculated",
+      "source_count": 4,
+      "sources": [
+        {
+          "source_id": "57b81d50fb1d7344",
+          "organization": "Bing",
+          "title": "Ball State University Receives $12 Million To Bring AI Literacy Into Undergraduate Courses",
+          "url": "https://pulse2.com/ball-state-university-receives-12-million-to-bring-ai-literacy-into-undergraduate-courses/",
+          "publication_date": "2026-11-28",
+          "source_tier": 4
+        },
+        {
+          "source_id": "d69e8da016f45a58",
+          "organization": "Bing",
+          "title": "Lilly Endowment's $12 million grant will benefit AI education at BSU",
+          "url": "https://www.msn.com/en-us/news/other/lilly-endowments-12-million-grant-will-benefit-ai-education-at-bsu/ar-AA2idHHN",
+          "publication_date": "2026-11-25",
+          "source_tier": 4
+        },
+        {
+          "source_id": "57eafb5c9045b883",
+          "organization": "Bing",
+          "title": "ELEVATION GLOBAL MEDIA GROUP GOES GLOBAL: EXPANDING MEDIA EDUCATION, AI LITERACY & DIGITAL SAFETY",
+          "url": "https://www.providencejournal.com/press-release/story/150845/elevation-global-media-group-goes-global-expanding-media-education-ai-literacy-digital-safety/",
+          "publication_date": "2026-11-24",
+          "source_tier": 4
+        },
+        {
+          "source_id": "0ab41f07b607c79e",
+          "organization": "Bing",
+          "title": "Codio Launches AI Literacy Offering as Higher Education Prepares Students for a Workforce Being Reshaped by AI",
+          "url": "https://finance.yahoo.com/technology/ai/articles/codio-launches-ai-literacy-offering-130000212.html",
+          "publication_date": "2026-08-18",
+          "source_tier": 4
         }
       ]
     },
@@ -274,21 +257,13 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 5.0,
+      "skill_share": 3.8461538461538463,
       "share_change": null,
-      "emerging_score": 0.4183,
-      "confidence": "medium",
+      "emerging_score": 0.3216,
+      "confidence": "low",
       "evidence_type": "calculated",
-      "source_count": 3,
+      "source_count": 2,
       "sources": [
-        {
-          "source_id": "fb4d2d7dd70f63ba",
-          "organization": "arXiv CS.AI",
-          "title": "FIG-MAC: A Fine-grained Inspiration Graph Empowered Multi-Agent Collaboration for Automated Scientific Hypothesis Generation",
-          "url": "https://arxiv.org/abs/2611.33563",
-          "publication_date": "2026-11-27",
-          "source_tier": 2
-        },
         {
           "source_id": "2b2103e4aa6ad1ad",
           "organization": "Microsoft Work Lab",
@@ -313,9 +288,9 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 3.3333333333333335,
+      "skill_share": 3.8461538461538463,
       "share_change": null,
-      "emerging_score": 0.2206,
+      "emerging_score": 0.2204,
       "confidence": "medium",
       "evidence_type": "calculated",
       "source_count": 4,
@@ -355,24 +330,86 @@
       ]
     },
     {
-      "skill_id": "ai_literacy",
-      "skill_name": "AI Literacy",
+      "skill_id": "critical_thinking",
+      "skill_name": "Critical Thinking",
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 1.6666666666666667,
+      "skill_share": 1.9230769230769231,
       "share_change": null,
-      "emerging_score": 0.1664,
+      "emerging_score": 0.1663,
       "confidence": "low",
       "evidence_type": "calculated",
       "source_count": 1,
       "sources": [
         {
-          "source_id": "d69e8da016f45a58",
+          "source_id": "0bee8559834ba18f",
           "organization": "Bing",
-          "title": "Lilly Endowment's $12 million grant will benefit AI education at BSU",
-          "url": "https://www.msn.com/en-us/news/other/lilly-endowments-12-million-grant-will-benefit-ai-education-at-bsu/ar-AA2idHHN",
-          "publication_date": "2026-11-25",
+          "title": "Learning & Development Leaders Say AI Is Degrading Employees\u2019 Human Skills, General Assembly Research Finds",
+          "url": "https://www.usatoday.com/press-release/story/58356/learning-development-leaders-say-ai-is-degrading-employees-human-skills-general-assembly-research-finds/",
+          "publication_date": "2026-11-16",
+          "source_tier": 4
+        }
+      ]
+    },
+    {
+      "skill_id": "digital_literacy",
+      "skill_name": "Digital Literacy",
+      "yoy_growth": null,
+      "mom_growth": null,
+      "rolling_12m_change": null,
+      "skill_share": 1.9230769230769231,
+      "share_change": null,
+      "emerging_score": 0.1537,
+      "confidence": "low",
+      "evidence_type": "calculated",
+      "source_count": 3,
+      "sources": [
+        {
+          "source_id": "9aabeb9fcbb13fb8",
+          "organization": "World Bank",
+          "title": "World Bank Open Data \u2014 internet_users (IT.NET.USER.ZS)",
+          "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS",
+          "publication_date": "2025-12-01",
+          "source_tier": 1
+        },
+        {
+          "source_id": "9303d612853f978f",
+          "organization": "World Bank",
+          "title": "World Bank Open Data \u2014 mobile_subscriptions (IT.CEL.SETS.P2)",
+          "url": "https://data.worldbank.org/indicator/IT.CEL.SETS.P2",
+          "publication_date": "2025-12-01",
+          "source_tier": 1
+        },
+        {
+          "source_id": "0ab41f07b607c79e",
+          "organization": "Bing",
+          "title": "Codio Launches AI Literacy Offering as Higher Education Prepares Students for a Workforce Being Reshaped by AI",
+          "url": "https://finance.yahoo.com/technology/ai/articles/codio-launches-ai-literacy-offering-130000212.html",
+          "publication_date": "2026-08-18",
+          "source_tier": 4
+        }
+      ]
+    },
+    {
+      "skill_id": "responsible_ai_use",
+      "skill_name": "Responsible AI Use",
+      "yoy_growth": null,
+      "mom_growth": null,
+      "rolling_12m_change": null,
+      "skill_share": 1.9230769230769231,
+      "share_change": null,
+      "emerging_score": 0.1537,
+      "confidence": "low",
+      "evidence_type": "calculated",
+      "source_count": 1,
+      "sources": [
+        {
+          "source_id": "0ab41f07b607c79e",
+          "organization": "Bing",
+          "title": "Codio Launches AI Literacy Offering as Higher Education Prepares Students for a Workforce Being Reshaped by AI",
+          "url": "https://finance.yahoo.com/technology/ai/articles/codio-launches-ai-literacy-offering-130000212.html",
+          "publication_date": "2026-08-18",
           "source_tier": 4
         }
       ]
@@ -381,6 +418,19 @@
   "monthly_data": [
     {
       "skill": "AI Literacy",
+      "series": [
+        {
+          "month": "2026-08",
+          "demand_index": 1.0
+        },
+        {
+          "month": "2026-11",
+          "demand_index": 3.0
+        }
+      ]
+    },
+    {
+      "skill": "Critical Thinking",
       "series": [
         {
           "month": "2026-11",
@@ -393,7 +443,7 @@
       "series": [
         {
           "month": "2026-11",
-          "demand_index": 3.0
+          "demand_index": 4.0
         }
       ]
     },
@@ -402,7 +452,7 @@
       "series": [
         {
           "month": "2026-11",
-          "demand_index": 13.0
+          "demand_index": 7.0
         }
       ]
     },
@@ -441,7 +491,7 @@
         },
         {
           "month": "2026-11",
-          "demand_index": 2.0
+          "demand_index": 1.0
         }
       ]
     },
@@ -449,12 +499,8 @@
       "skill": "Collaboration",
       "series": [
         {
-          "month": "2026-10",
-          "demand_index": 5.0
-        },
-        {
           "month": "2026-11",
-          "demand_index": 9.0
+          "demand_index": 7.0
         }
       ]
     },
@@ -463,7 +509,25 @@
       "series": [
         {
           "month": "2026-11",
-          "demand_index": 9.0
+          "demand_index": 8.0
+        }
+      ]
+    },
+    {
+      "skill": "Digital Literacy",
+      "series": [
+        {
+          "month": "2026-08",
+          "demand_index": 1.0
+        }
+      ]
+    },
+    {
+      "skill": "Responsible AI Use",
+      "series": [
+        {
+          "month": "2026-08",
+          "demand_index": 1.0
         }
       ]
     }
@@ -471,45 +535,45 @@
   "industry_comparison": [
     {
       "industry": "education",
-      "count": 19,
-      "percentage": 31.7
+      "count": 15,
+      "percentage": 28.8
     },
     {
       "industry": "general",
-      "count": 17,
-      "percentage": 28.3
+      "count": 14,
+      "percentage": 26.9
     },
     {
       "industry": "technology",
-      "count": 11,
-      "percentage": 18.3
+      "count": 13,
+      "percentage": 25.0
     },
     {
       "industry": "manufacturing",
-      "count": 5,
-      "percentage": 8.3
+      "count": 4,
+      "percentage": 7.7
     },
     {
       "industry": "government",
-      "count": 4,
-      "percentage": 6.7
-    },
-    {
-      "industry": "healthcare",
-      "count": 2,
-      "percentage": 3.3
+      "count": 3,
+      "percentage": 5.8
     },
     {
       "industry": "finance",
       "count": 2,
-      "percentage": 3.3
+      "percentage": 3.8
+    },
+    {
+      "industry": "healthcare",
+      "count": 1,
+      "percentage": 1.9
     }
   ],
   "new_skills_detected": [],
   "evidence_confidence": {
-    "high": 3,
+    "high": 2,
     "medium": 4,
-    "low": 24
+    "low": 25
   },
   "sources": [
     {
@@ -656,63 +720,6 @@
       ]
     },
     {
-      "source_id": "76f6a573b7065539",
-      "organization": "arXiv CS.AI",
-      "title": "Brand Recall and Category Accuracy in Language Models: An Audit of 1,000 B2B SaaS Brands",
-      "url": "https://arxiv.org/abs/2611.33322",
-      "publication_date": "2026-11-27",
-      "source_tier": 2,
-      "skills": [
-        "Presentation"
-      ]
-    },
-    {
-      "source_id": "81aecfdd63b409e8",
-      "organization": "arXiv CS.AI",
-      "title": "Collaborative Language Models for Semantic IoT Data Processing: Validation through Zero-Shot Human Activity Recognition",
-      "url": "https://arxiv.org/abs/2611.33411",
-      "publication_date": "2026-11-27",
-      "source_tier": 2,
-      "skills": [
-        "Collaboration"
-      ]
-    },
-    {
-      "source_id": "a80832cf4006afb9",
-      "organization": "arXiv CS.AI",
-      "title": "Confidence scores for gated automation of large language models",
-      "url": "https://arxiv.org/abs/2611.33394",
-      "publication_date": "2026-11-27",
-      "source_tier": 2,
-      "skills": [
-        "Decision-Making"
-      ]
-    },
-    {
-      "source_id": "b7833b9b335f3528",
-      "organization": "arXiv CS.AI",
-      "title": "Controllable CAD Generation and Interactive Editing of Fluid Rotors",
-      "url": "https://arxiv.org/abs/2611.33617",
-      "publication_date": "2026-11-27",
-      "source_tier": 2,
-      "skills": [
-        "Presentation"
-      ]
-    },
-    {
-      "source_id": "fb4d2d7dd70f63ba",
-      "organization": "arXiv CS.AI",
-      "title": "FIG-MAC: A Fine-grained Inspiration Graph Empowered Multi-Agent Collaboration for Automated Scientific Hypothesis Generation",
-      "url": "https://arxiv.org/abs/2611.33563",
-      "publication_date": "2026-11-27",
-      "source_tier": 2,
-      "skills": [
-        "Collaboration",
-        "Presentation",
-        "Teamwork"
-      ]
-    },
-    {
       "source_id": "3ece93459cb08836",
       "organization": "IEEE Spectrum AI",
       "title": "How a Kenyan Startup Is Rethinking AI for Small Businesses",
@@ -736,17 +743,6 @@
       ]
     },
     {
-      "source_id": "7533e4968248f837",
-      "organization": "arXiv CS.AI",
-      "title": "Learning from Natural Images Untangles Number Sense",
-      "url": "https://arxiv.org/abs/2611.33615",
-      "publication_date": "2026-11-27",
-      "source_tier": 2,
-      "skills": [
-        "Presentation"
-      ]
-    },
-    {
       "source_id": "7f87a6cc2629d3b3",
       "organization": "IEEE Spectrum AI",
       "title": "Meet Shepherd, the Meta-Agent Keeping Rogue AI in Check",
@@ -755,28 +751,6 @@
       "source_tier": 2,
       "skills": [
         "Collaboration"
-      ]
-    },
-    {
-      "source_id": "c373df9e2eb76bad",
-      "organization": "IEEE Spectrum AI",
-      "title": "Systems Thinking Is Vital in the Age of AI",
-      "url": "https://spectrum.ieee.org/systems-thinking-vital-in-ai",
-      "publication_date": "2026-10-28",
-      "source_tier": 2,
-      "skills": [
-        "Collaboration"
-      ]
-    },
-    {
-      "source_id": "d04be960d3f36147",
-      "organization": "arXiv CS.AI",
-      "title": "The Platonic Representation Hypothesis in Jacobian-Space: Language and Vision Models Agree Approximately Up to a Rotation",
-      "url": "https://arxiv.org/abs/2611.33304",
-      "publication_date": "2026-11-27",
-      "source_tier": 2,
-      "skills": [
-        "Presentation"
       ]
     },
     {
@@ -814,6 +788,17 @@
       ]
     },
     {
+      "source_id": "57b81d50fb1d7344",
+      "organization": "Bing",
+      "title": "Ball State University Receives $12 Million To Bring AI Literacy Into Undergraduate Courses",
+      "url": "https://pulse2.com/ball-state-university-receives-12-million-to-bring-ai-literacy-into-undergraduate-courses/",
+      "publication_date": "2026-11-28",
+      "source_tier": 4,
+      "skills": [
+        "AI Literacy"
+      ]
+    },
+    {
       "source_id": "a10d71013abba3bc",
       "organization": "Bing",
       "title": "Blind spots in human-AI teamwork pose serious risks, warns Talogy's Chief Scientist",
@@ -825,6 +810,30 @@
       ]
     },
     {
+      "source_id": "0ab41f07b607c79e",
+      "organization": "Bing",
+      "title": "Codio Launches AI Literacy Offering as Higher Education Prepares Students for a Workforce Being Reshaped by AI",
+      "url": "https://finance.yahoo.com/technology/ai/articles/codio-launches-ai-literacy-offering-130000212.html",
+      "publication_date": "2026-08-18",
+      "source_tier": 4,
+      "skills": [
+        "AI Literacy",
+        "Digital Literacy",
+        "Responsible AI Use"
+      ]
+    },
+    {
+      "source_id": "57eafb5c9045b883",
+      "organization": "Bing",
+      "title": "ELEVATION GLOBAL MEDIA GROUP GOES GLOBAL: EXPANDING MEDIA EDUCATION, AI LITERACY & DIGITAL SAFETY",
+      "url": "https://www.providencejournal.com/press-release/story/150845/elevation-global-media-group-goes-global-expanding-media-education-ai-literacy-digital-safety/",
+      "publication_date": "2026-11-24",
+      "source_tier": 4,
+      "skills": [
+        "AI Literacy"
+      ]
+    },
+    {
       "source_id": "571b482db9fe8faa",
       "organization": "Bing",
       "title": "I Asked An OpenAI Employee How She Uses AI At Work. Here\u2019s Her Answer",
@@ -833,6 +842,18 @@
       "source_tier": 4,
       "skills": [
         "Leadership"
+      ]
+    },
+    {
+      "source_id": "0bee8559834ba18f",
+      "organization": "Bing",
+      "title": "Learning & Development Leaders Say AI Is Degrading Employees\u2019 Human Skills, General Assembly Research Finds",
+      "url": "https://www.usatoday.com/press-release/story/58356/learning-development-leaders-say-ai-is-degrading-employees-human-skills-general-assembly-research-finds/",
+      "publication_date": "2026-11-16",
+      "source_tier": 4,
+      "skills": [
+        "Communication",
+        "Critical Thinking"
       ]
     },
     {
