@@ -1,14 +1,61 @@
 {
-  "generated_at": "2026-11-28T21:13:46.297667",
+  "generated_at": "2026-11-29T21:26:44.908208",
   "total_skills": 31,
   "emerging_skills": 4,
-  "increasing_skills": 7,
-  "declining_skills": 4,
+  "increasing_skills": 6,
+  "declining_skills": 6,
   "new_evidence_items": 43,
-  "sources_analyzed": 89,
+  "sources_analyzed": 100,
   "industries_tracked": 7,
   "countries_tracked": 2,
   "trends": [
+    {
+      "skill_id": "collaboration",
+      "skill_name": "Collaboration",
+      "yoy_growth": null,
+      "mom_growth": null,
+      "rolling_12m_change": null,
+      "skill_share": 15.384615384615385,
+      "share_change": null,
+      "emerging_score": 0.6405,
+      "confidence": "medium",
+      "evidence_type": "calculated",
+      "source_count": 4,
+      "sources": [
+        {
+          "source_id": "7f87a6cc2629d3b3",
+          "organization": "IEEE Spectrum AI",
+          "title": "Meet Shepherd, the Meta-Agent Keeping Rogue AI in Check",
+          "url": "https://spectrum.ieee.org/ai-agent-manager",
+          "publication_date": "2026-11-19",
+          "source_tier": 2
+        },
+        {
+          "source_id": "e414906e589fbb6b",
+          "organization": "IEEE Spectrum AI",
+          "title": "Will AI Coding Eat Video Game Engines?",
+          "url": "https://spectrum.ieee.org/epic-games-unreal-engine-ai",
+          "publication_date": "2026-11-18",
+          "source_tier": 2
+        },
+        {
+          "source_id": "b963043e10f90f2d",
+          "organization": "IEEE Spectrum AI",
+          "title": "IEEE Celebrates 10 Years of Incorporating Ethics Into AI Systems",
+          "url": "https://spectrum.ieee.org/ieee-ethics-ai-systems",
+          "publication_date": "2026-11-17",
+          "source_tier": 2
+        },
+        {
+          "source_id": "3d54c10ec4f02ed1",
+          "organization": "Bing",
+          "title": "Traditional Teamwork Frameworks Show Fragile Fit in Human-AI Design Collaboration",
+          "url": "https://bioengineer.org/traditional-teamwork-frameworks-show-fragile-fit-in-human-ai-design-collaboration/",
+          "publication_date": "2026-11-28",
+          "source_tier": 4
+        }
+      ]
+    },
     {
       "skill_id": "leadership",
       "skill_name": "Leadership",
@@ -17,7 +64,7 @@
       "rolling_12m_change": null,
       "skill_share": 11.538461538461538,
       "share_change": null,
-      "emerging_score": 0.627,
+      "emerging_score": 0.6269,
       "confidence": "medium",
       "evidence_type": "calculated",
       "source_count": 4,
@@ -64,7 +111,7 @@
       "rolling_12m_change": null,
       "skill_share": 15.384615384615385,
       "share_change": null,
-      "emerging_score": 0.6207,
+      "emerging_score": 0.6205,
       "confidence": "medium",
       "evidence_type": "calculated",
       "source_count": 3,
@@ -103,7 +150,7 @@
       "rolling_12m_change": null,
       "skill_share": 13.461538461538462,
       "share_change": null,
-      "emerging_score": 0.6163,
+      "emerging_score": 0.6162,
       "confidence": "high",
       "evidence_type": "calculated",
       "source_count": 2,
@@ -127,56 +174,17 @@
       ]
     },
     {
-      "skill_id": "collaboration",
-      "skill_name": "Collaboration",
-      "yoy_growth": null,
-      "mom_growth": null,
-      "rolling_12m_change": null,
-      "skill_share": 13.461538461538462,
-      "share_change": null,
-      "emerging_score": 0.5863,
-      "confidence": "high",
-      "evidence_type": "calculated",
-      "source_count": 3,
-      "sources": [
-        {
-          "source_id": "7f87a6cc2629d3b3",
-          "organization": "IEEE Spectrum AI",
-          "title": "Meet Shepherd, the Meta-Agent Keeping Rogue AI in Check",
-          "url": "https://spectrum.ieee.org/ai-agent-manager",
-          "publication_date": "2026-11-19",
-          "source_tier": 2
-        },
-        {
-          "source_id": "e414906e589fbb6b",
-          "organization": "IEEE Spectrum AI",
-          "title": "Will AI Coding Eat Video Game Engines?",
-          "url": "https://spectrum.ieee.org/epic-games-unreal-engine-ai",
-          "publication_date": "2026-11-18",
-          "source_tier": 2
-        },
-        {
-          "source_id": "b963043e10f90f2d",
-          "organization": "IEEE Spectrum AI",
-          "title": "IEEE Celebrates 10 Years of Incorporating Ethics Into AI Systems",
-          "url": "https://spectrum.ieee.org/ieee-ethics-ai-systems",
-          "publication_date": "2026-11-17",
-          "source_tier": 2
-        }
-      ]
-    },
-    {
       "skill_id": "communication",
       "skill_name": "Communication",
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 7.6923076923076925,
+      "skill_share": 5.769230769230769,
       "share_change": null,
-      "emerging_score": 0.4776,
-      "confidence": "medium",
+      "emerging_score": 0.4262,
+      "confidence": "high",
       "evidence_type": "calculated",
-      "source_count": 3,
+      "source_count": 2,
       "sources": [
         {
           "source_id": "7d321100ff62c45c",
@@ -193,13 +201,44 @@
           "url": "https://spectrum.ieee.org/optical-computing-ai",
           "publication_date": "2026-11-17",
           "source_tier": 2
+        }
+      ]
+    },
+    {
+      "skill_id": "teamwork",
+      "skill_name": "Teamwork",
+      "yoy_growth": null,
+      "mom_growth": null,
+      "rolling_12m_change": null,
+      "skill_share": 5.769230769230769,
+      "share_change": null,
+      "emerging_score": 0.3997,
+      "confidence": "low",
+      "evidence_type": "calculated",
+      "source_count": 3,
+      "sources": [
+        {
+          "source_id": "2b2103e4aa6ad1ad",
+          "organization": "Microsoft Work Lab",
+          "title": "Learn the rules: The hacker mindset",
+          "url": "https://www.microsoft.com/en-us/research/podcast/learn-the-rules-the-hacker-mindset/",
+          "publication_date": "2026-11-03",
+          "source_tier": 3
         },
         {
-          "source_id": "0bee8559834ba18f",
+          "source_id": "3d54c10ec4f02ed1",
           "organization": "Bing",
-          "title": "Learning & Development Leaders Say AI Is Degrading Employees\u2019 Human Skills, General Assembly Research Finds",
-          "url": "https://www.usatoday.com/press-release/story/58356/learning-development-leaders-say-ai-is-degrading-employees-human-skills-general-assembly-research-finds/",
-          "publication_date": "2026-11-16",
+          "title": "Traditional Teamwork Frameworks Show Fragile Fit in Human-AI Design Collaboration",
+          "url": "https://bioengineer.org/traditional-teamwork-frameworks-show-fragile-fit-in-human-ai-design-collaboration/",
+          "publication_date": "2026-11-28",
+          "source_tier": 4
+        },
+        {
+          "source_id": "a10d71013abba3bc",
+          "organization": "Bing",
+          "title": "Blind spots in human-AI teamwork pose serious risks, warns Talogy's Chief Scientist",
+          "url": "https://finance.yahoo.com/technology/ai/articles/blind-spots-human-ai-teamwork-110400744.html",
+          "publication_date": "2026-07-08",
           "source_tier": 4
         }
       ]
@@ -210,35 +249,19 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 7.6923076923076925,
+      "skill_share": 3.8461538461538463,
       "share_change": null,
-      "emerging_score": 0.3857,
+      "emerging_score": 0.2474,
       "confidence": "low",
       "evidence_type": "calculated",
-      "source_count": 4,
+      "source_count": 2,
       "sources": [
-        {
-          "source_id": "57b81d50fb1d7344",
-          "organization": "Bing",
-          "title": "Ball State University Receives $12 Million To Bring AI Literacy Into Undergraduate Courses",
-          "url": "https://pulse2.com/ball-state-university-receives-12-million-to-bring-ai-literacy-into-undergraduate-courses/",
-          "publication_date": "2026-11-28",
-          "source_tier": 4
-        },
         {
           "source_id": "d69e8da016f45a58",
           "organization": "Bing",
           "title": "Lilly Endowment's $12 million grant will benefit AI education at BSU",
           "url": "https://www.msn.com/en-us/news/other/lilly-endowments-12-million-grant-will-benefit-ai-education-at-bsu/ar-AA2idHHN",
           "publication_date": "2026-11-25",
-          "source_tier": 4
-        },
-        {
-          "source_id": "57eafb5c9045b883",
-          "organization": "Bing",
-          "title": "ELEVATION GLOBAL MEDIA GROUP GOES GLOBAL: EXPANDING MEDIA EDUCATION, AI LITERACY & DIGITAL SAFETY",
-          "url": "https://www.providencejournal.com/press-release/story/150845/elevation-global-media-group-goes-global-expanding-media-education-ai-literacy-digital-safety/",
-          "publication_date": "2026-11-24",
           "source_tier": 4
         },
         {
@@ -252,37 +275,6 @@
       ]
     },
     {
-      "skill_id": "teamwork",
-      "skill_name": "Teamwork",
-      "yoy_growth": null,
-      "mom_growth": null,
-      "rolling_12m_change": null,
-      "skill_share": 3.8461538461538463,
-      "share_change": null,
-      "emerging_score": 0.3216,
-      "confidence": "low",
-      "evidence_type": "calculated",
-      "source_count": 2,
-      "sources": [
-        {
-          "source_id": "2b2103e4aa6ad1ad",
-          "organization": "Microsoft Work Lab",
-          "title": "Learn the rules: The hacker mindset",
-          "url": "https://www.microsoft.com/en-us/research/podcast/learn-the-rules-the-hacker-mindset/",
-          "publication_date": "2026-11-03",
-          "source_tier": 3
-        },
-        {
-          "source_id": "a10d71013abba3bc",
-          "organization": "Bing",
-          "title": "Blind spots in human-AI teamwork pose serious risks, warns Talogy's Chief Scientist",
-          "url": "https://finance.yahoo.com/technology/ai/articles/blind-spots-human-ai-teamwork-110400744.html",
-          "publication_date": "2026-07-08",
-          "source_tier": 4
-        }
-      ]
-    },
-    {
       "skill_id": "adaptability",
       "skill_name": "Adaptability",
       "yoy_growth": null,
@@ -290,7 +282,7 @@
       "rolling_12m_change": null,
       "skill_share": 3.8461538461538463,
       "share_change": null,
-      "emerging_score": 0.2204,
+      "emerging_score": 0.2203,
       "confidence": "medium",
       "evidence_type": "calculated",
       "source_count": 4,
@@ -330,24 +322,47 @@
       ]
     },
     {
-      "skill_id": "critical_thinking",
-      "skill_name": "Critical Thinking",
+      "skill_id": "ai_collaboration",
+      "skill_name": "AI Collaboration",
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
       "skill_share": 1.9230769230769231,
       "share_change": null,
-      "emerging_score": 0.1663,
+      "emerging_score": 0.1662,
       "confidence": "low",
       "evidence_type": "calculated",
       "source_count": 1,
       "sources": [
         {
-          "source_id": "0bee8559834ba18f",
+          "source_id": "3d54c10ec4f02ed1",
           "organization": "Bing",
-          "title": "Learning & Development Leaders Say AI Is Degrading Employees\u2019 Human Skills, General Assembly Research Finds",
-          "url": "https://www.usatoday.com/press-release/story/58356/learning-development-leaders-say-ai-is-degrading-employees-human-skills-general-assembly-research-finds/",
-          "publication_date": "2026-11-16",
+          "title": "Traditional Teamwork Frameworks Show Fragile Fit in Human-AI Design Collaboration",
+          "url": "https://bioengineer.org/traditional-teamwork-frameworks-show-fragile-fit-in-human-ai-design-collaboration/",
+          "publication_date": "2026-11-28",
+          "source_tier": 4
+        }
+      ]
+    },
+    {
+      "skill_id": "human_ai_collaboration",
+      "skill_name": "Human-AI Collaboration",
+      "yoy_growth": null,
+      "mom_growth": null,
+      "rolling_12m_change": null,
+      "skill_share": 1.9230769230769231,
+      "share_change": null,
+      "emerging_score": 0.1662,
+      "confidence": "low",
+      "evidence_type": "calculated",
+      "source_count": 1,
+      "sources": [
+        {
+          "source_id": "3d54c10ec4f02ed1",
+          "organization": "Bing",
+          "title": "Traditional Teamwork Frameworks Show Fragile Fit in Human-AI Design Collaboration",
+          "url": "https://bioengineer.org/traditional-teamwork-frameworks-show-fragile-fit-in-human-ai-design-collaboration/",
+          "publication_date": "2026-11-28",
           "source_tier": 4
         }
       ]
@@ -360,7 +375,7 @@
       "rolling_12m_change": null,
       "skill_share": 1.9230769230769231,
       "share_change": null,
-      "emerging_score": 0.1537,
+      "emerging_score": 0.1536,
       "confidence": "low",
       "evidence_type": "calculated",
       "source_count": 3,
@@ -399,7 +414,7 @@
       "rolling_12m_change": null,
       "skill_share": 1.9230769230769231,
       "share_change": null,
-      "emerging_score": 0.1537,
+      "emerging_score": 0.1536,
       "confidence": "low",
       "evidence_type": "calculated",
       "source_count": 1,
@@ -425,12 +440,12 @@
         },
         {
           "month": "2026-11",
-          "demand_index": 3.0
+          "demand_index": 1.0
         }
       ]
     },
     {
-      "skill": "Critical Thinking",
+      "skill": "AI Collaboration",
       "series": [
         {
           "month": "2026-11",
@@ -443,7 +458,7 @@
       "series": [
         {
           "month": "2026-11",
-          "demand_index": 4.0
+          "demand_index": 3.0
         }
       ]
     },
@@ -491,7 +506,7 @@
         },
         {
           "month": "2026-11",
-          "demand_index": 1.0
+          "demand_index": 2.0
         }
       ]
     },
@@ -500,7 +515,7 @@
       "series": [
         {
           "month": "2026-11",
-          "demand_index": 7.0
+          "demand_index": 8.0
         }
       ]
     },
@@ -523,6 +538,15 @@
       ]
     },
     {
+      "skill": "Human-AI Collaboration",
+      "series": [
+        {
+          "month": "2026-11",
+          "demand_index": 1.0
+        }
+      ]
+    },
+    {
       "skill": "Responsible AI Use",
       "series": [
         {
@@ -534,19 +558,19 @@
   ],
   "industry_comparison": [
     {
-      "industry": "education",
-      "count": 15,
-      "percentage": 28.8
-    },
-    {
       "industry": "general",
-      "count": 14,
-      "percentage": 26.9
+      "count": 18,
+      "percentage": 34.6
     },
     {
       "industry": "technology",
-      "count": 13,
-      "percentage": 25.0
+      "count": 12,
+      "percentage": 23.1
+    },
+    {
+      "industry": "education",
+      "count": 12,
+      "percentage": 23.1
     },
     {
       "industry": "manufacturing",
@@ -788,17 +812,6 @@
       ]
     },
     {
-      "source_id": "57b81d50fb1d7344",
-      "organization": "Bing",
-      "title": "Ball State University Receives $12 Million To Bring AI Literacy Into Undergraduate Courses",
-      "url": "https://pulse2.com/ball-state-university-receives-12-million-to-bring-ai-literacy-into-undergraduate-courses/",
-      "publication_date": "2026-11-28",
-      "source_tier": 4,
-      "skills": [
-        "AI Literacy"
-      ]
-    },
-    {
       "source_id": "a10d71013abba3bc",
       "organization": "Bing",
       "title": "Blind spots in human-AI teamwork pose serious risks, warns Talogy's Chief Scientist",
@@ -823,17 +836,6 @@
       ]
     },
     {
-      "source_id": "57eafb5c9045b883",
-      "organization": "Bing",
-      "title": "ELEVATION GLOBAL MEDIA GROUP GOES GLOBAL: EXPANDING MEDIA EDUCATION, AI LITERACY & DIGITAL SAFETY",
-      "url": "https://www.providencejournal.com/press-release/story/150845/elevation-global-media-group-goes-global-expanding-media-education-ai-literacy-digital-safety/",
-      "publication_date": "2026-11-24",
-      "source_tier": 4,
-      "skills": [
-        "AI Literacy"
-      ]
-    },
-    {
       "source_id": "571b482db9fe8faa",
       "organization": "Bing",
       "title": "I Asked An OpenAI Employee How She Uses AI At Work. Here\u2019s Her Answer",
@@ -842,18 +844,6 @@
       "source_tier": 4,
       "skills": [
         "Leadership"
-      ]
-    },
-    {
-      "source_id": "0bee8559834ba18f",
-      "organization": "Bing",
-      "title": "Learning & Development Leaders Say AI Is Degrading Employees\u2019 Human Skills, General Assembly Research Finds",
-      "url": "https://www.usatoday.com/press-release/story/58356/learning-development-leaders-say-ai-is-degrading-employees-human-skills-general-assembly-research-finds/",
-      "publication_date": "2026-11-16",
-      "source_tier": 4,
-      "skills": [
-        "Communication",
-        "Critical Thinking"
       ]
     },
     {
@@ -888,6 +878,20 @@
       "source_tier": 4,
       "skills": [
         "Leadership"
+      ]
+    },
+    {
+      "source_id": "3d54c10ec4f02ed1",
+      "organization": "Bing",
+      "title": "Traditional Teamwork Frameworks Show Fragile Fit in Human-AI Design Collaboration",
+      "url": "https://bioengineer.org/traditional-teamwork-frameworks-show-fragile-fit-in-human-ai-design-collaboration/",
+      "publication_date": "2026-11-28",
+      "source_tier": 4,
+      "skills": [
+        "AI Collaboration",
+        "Collaboration",
+        "Human-AI Collaboration",
+        "Teamwork"
       ]
     }
   ]
