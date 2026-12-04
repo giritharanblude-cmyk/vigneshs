@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-03T16:05:14.246286",
+  "generated_at": "2026-12-04T21:36:06.521327",
   "total_skills": 31,
   "emerging_skills": 5,
-  "increasing_skills": 7,
-  "declining_skills": 3,
+  "increasing_skills": 8,
+  "declining_skills": 2,
   "new_evidence_items": 47,
-  "sources_analyzed": 108,
+  "sources_analyzed": 116,
   "industries_tracked": 6,
-  "countries_tracked": 2,
+  "countries_tracked": 3,
   "trends": [
     {
       "skill_id": "leadership",
@@ -15,12 +15,12 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 16.666666666666664,
+      "skill_share": 17.857142857142858,
       "share_change": null,
-      "emerging_score": 0.6659,
+      "emerging_score": 0.6913,
       "confidence": "medium",
       "evidence_type": "calculated",
-      "source_count": 4,
+      "source_count": 5,
       "sources": [
         {
           "source_id": "563f29ea9cd23cee",
@@ -47,6 +47,14 @@
           "source_tier": 3
         },
         {
+          "source_id": "74af4c29cbea93d6",
+          "organization": "Bing",
+          "title": "The AI Training Crisis Is Becoming A Leadership Failure",
+          "url": "https://www.forbes.com/sites/michaeledmondson/2026/11/24/the-ai-training-crisis-is-becoming-a-leadership-failure/",
+          "publication_date": "2026-11-24",
+          "source_tier": 4
+        },
+        {
           "source_id": "089b1936ed5ec4fc",
           "organization": "Bing",
           "title": "The skills people still perform better than AI, according to workplace experts",
@@ -57,17 +65,64 @@
       ]
     },
     {
+      "skill_id": "decision_making",
+      "skill_name": "Decision-Making",
+      "yoy_growth": null,
+      "mom_growth": null,
+      "rolling_12m_change": null,
+      "skill_share": 16.071428571428573,
+      "share_change": null,
+      "emerging_score": 0.6435,
+      "confidence": "medium",
+      "evidence_type": "calculated",
+      "source_count": 4,
+      "sources": [
+        {
+          "source_id": "360a5cf008ebe7bc",
+          "organization": "IEEE Spectrum AI",
+          "title": "AI Companies Develop Decision Models to Avoid Hallucinations",
+          "url": "https://spectrum.ieee.org/typesafe-ai-hallucination-decision-models",
+          "publication_date": "2026-11-16",
+          "source_tier": 2
+        },
+        {
+          "source_id": "8077b9769aaeefde",
+          "organization": "IEEE Spectrum AI",
+          "title": "AI Agents Are Testing the Limits of Zero-Trust Security",
+          "url": "https://spectrum.ieee.org/zero-trust-agentic-ai-architecture",
+          "publication_date": "2026-11-09",
+          "source_tier": 2
+        },
+        {
+          "source_id": "d69e8da016f45a58",
+          "organization": "Bing",
+          "title": "Lilly Endowment's $12 million grant will benefit AI education at BSU",
+          "url": "https://www.msn.com/en-us/news/other/lilly-endowments-12-million-grant-will-benefit-ai-education-at-bsu/ar-AA2idHHN",
+          "publication_date": "2026-11-25",
+          "source_tier": 4
+        },
+        {
+          "source_id": "5047cd4e6bb1db9b",
+          "organization": "Bing",
+          "title": "What Does Responsible AI in HR Truly Look Like?",
+          "url": "https://www.shrm.org/in/topics-tools/news/blogs/what-does-responsible-ai-in-hr-truly-look-like",
+          "publication_date": "2026-08-23",
+          "source_tier": 4
+        }
+      ]
+    },
+    {
       "skill_id": "collaboration",
       "skill_name": "Collaboration",
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 14.814814814814813,
+      "skill_share": 12.5,
       "share_change": null,
-      "emerging_score": 0.64,
-      "confidence": "medium",
+      "emerging_score": 0.5855,
+      "confidence": "high",
       "evidence_type": "calculated",
-      "source_count": 4,
+      "source_count": 3,
       "sources": [
         {
           "source_id": "7f87a6cc2629d3b3",
@@ -92,44 +147,52 @@
           "url": "https://spectrum.ieee.org/ieee-ethics-ai-systems",
           "publication_date": "2026-11-17",
           "source_tier": 2
-        },
-        {
-          "source_id": "3d54c10ec4f02ed1",
-          "organization": "Bing",
-          "title": "Traditional Teamwork Frameworks Show Fragile Fit in Human-AI Design Collaboration",
-          "url": "https://bioengineer.org/traditional-teamwork-frameworks-show-fragile-fit-in-human-ai-design-collaboration/",
-          "publication_date": "2026-11-28",
-          "source_tier": 4
         }
       ]
     },
     {
-      "skill_id": "decision_making",
-      "skill_name": "Decision-Making",
+      "skill_id": "communication",
+      "skill_name": "Communication",
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 12.962962962962962,
+      "skill_share": 8.928571428571429,
       "share_change": null,
-      "emerging_score": 0.6156,
+      "emerging_score": 0.5421,
       "confidence": "high",
       "evidence_type": "calculated",
-      "source_count": 2,
+      "source_count": 4,
       "sources": [
         {
-          "source_id": "360a5cf008ebe7bc",
-          "organization": "IEEE Spectrum AI",
-          "title": "AI Companies Develop Decision Models to Avoid Hallucinations",
-          "url": "https://spectrum.ieee.org/typesafe-ai-hallucination-decision-models",
-          "publication_date": "2026-11-16",
+          "source_id": "7d321100ff62c45c",
+          "organization": "World Bank",
+          "title": "World Bank Open Data \u2014 services_employment_share (SL.SRV.EMPL.ZS)",
+          "url": "https://data.worldbank.org/indicator/SL.SRV.EMPL.ZS",
+          "publication_date": "2025-12-01",
+          "source_tier": 1
+        },
+        {
+          "source_id": "a22663b7ff7674e0",
+          "organization": "arXiv CS.AI",
+          "title": "Scholarly Communication Should Employ World Models to Make Implicit Knowledge Explicit",
+          "url": "https://arxiv.org/abs/2612.04593",
+          "publication_date": "2026-12-04",
           "source_tier": 2
         },
         {
-          "source_id": "8077b9769aaeefde",
+          "source_id": "2ccadd830c90c580",
+          "organization": "arXiv CS.AI",
+          "title": "Paper2Frame: Framework-Conditioned Paper-to-Code Generation with Coding Agents",
+          "url": "https://arxiv.org/abs/2612.04688",
+          "publication_date": "2026-12-04",
+          "source_tier": 2
+        },
+        {
+          "source_id": "0722e85a4b6928b3",
           "organization": "IEEE Spectrum AI",
-          "title": "AI Agents Are Testing the Limits of Zero-Trust Security",
-          "url": "https://spectrum.ieee.org/zero-trust-agentic-ai-architecture",
-          "publication_date": "2026-11-09",
+          "title": "AI Is Giving Optical Computing Another Shot",
+          "url": "https://spectrum.ieee.org/optical-computing-ai",
+          "publication_date": "2026-11-17",
           "source_tier": 2
         }
       ]
@@ -140,21 +203,13 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 9.25925925925926,
+      "skill_share": 7.142857142857142,
       "share_change": null,
-      "emerging_score": 0.5747,
+      "emerging_score": 0.5171,
       "confidence": "high",
       "evidence_type": "calculated",
-      "source_count": 3,
+      "source_count": 2,
       "sources": [
-        {
-          "source_id": "d9481edd43e051a5",
-          "organization": "arXiv CS.AI",
-          "title": "A possible path towards intelligence",
-          "url": "https://arxiv.org/abs/2612.02533",
-          "publication_date": "2026-12-03",
-          "source_tier": 2
-        },
         {
           "source_id": "cfb0060db23c5101",
           "organization": "IEEE Spectrum AI",
@@ -179,51 +234,19 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 14.814814814814813,
+      "skill_share": 5.357142857142857,
       "share_change": null,
-      "emerging_score": 0.5662,
+      "emerging_score": 0.3968,
       "confidence": "high",
       "evidence_type": "calculated",
-      "source_count": 6,
+      "source_count": 2,
       "sources": [
         {
-          "source_id": "792d8677d86aff78",
+          "source_id": "a22663b7ff7674e0",
           "organization": "arXiv CS.AI",
-          "title": "Language as a First-Class Citizen in Multimodal Representation Learning",
-          "url": "https://arxiv.org/abs/2612.02712",
-          "publication_date": "2026-12-03",
-          "source_tier": 2
-        },
-        {
-          "source_id": "2876ab3ab9e60e18",
-          "organization": "arXiv CS.AI",
-          "title": "HELIOS: Generative Multi-modal Imputation Preserves Turbulent Instability Signatures in Fusion Plasmas",
-          "url": "https://arxiv.org/abs/2612.02743",
-          "publication_date": "2026-12-03",
-          "source_tier": 2
-        },
-        {
-          "source_id": "e25bbab061f15925",
-          "organization": "arXiv CS.AI",
-          "title": "EvidenceTree: An Auditable Confirmation Harness for Adaptive Scientific Agents",
-          "url": "https://arxiv.org/abs/2612.02770",
-          "publication_date": "2026-12-03",
-          "source_tier": 2
-        },
-        {
-          "source_id": "6b067d2002cefded",
-          "organization": "arXiv CS.AI",
-          "title": "Nemotron 3.5 Embed and Rerank: Open State-of-the-Art Models for Multimodal and Multilingual Retrieval",
-          "url": "https://arxiv.org/abs/2612.02850",
-          "publication_date": "2026-12-03",
-          "source_tier": 2
-        },
-        {
-          "source_id": "56b36cfcc334818a",
-          "organization": "arXiv CS.AI",
-          "title": "LLM-Compiled Wiki versus RAG for Classroom Question Answering",
-          "url": "https://arxiv.org/abs/2612.02851",
-          "publication_date": "2026-12-03",
+          "title": "Scholarly Communication Should Employ World Models to Make Implicit Knowledge Explicit",
+          "url": "https://arxiv.org/abs/2612.04593",
+          "publication_date": "2026-12-04",
           "source_tier": 2
         },
         {
@@ -237,45 +260,14 @@
       ]
     },
     {
-      "skill_id": "communication",
-      "skill_name": "Communication",
-      "yoy_growth": null,
-      "mom_growth": null,
-      "rolling_12m_change": null,
-      "skill_share": 5.555555555555555,
-      "share_change": null,
-      "emerging_score": 0.4256,
-      "confidence": "high",
-      "evidence_type": "calculated",
-      "source_count": 2,
-      "sources": [
-        {
-          "source_id": "7d321100ff62c45c",
-          "organization": "World Bank",
-          "title": "World Bank Open Data \u2014 services_employment_share (SL.SRV.EMPL.ZS)",
-          "url": "https://data.worldbank.org/indicator/SL.SRV.EMPL.ZS",
-          "publication_date": "2025-12-01",
-          "source_tier": 1
-        },
-        {
-          "source_id": "0722e85a4b6928b3",
-          "organization": "IEEE Spectrum AI",
-          "title": "AI Is Giving Optical Computing Another Shot",
-          "url": "https://spectrum.ieee.org/optical-computing-ai",
-          "publication_date": "2026-11-17",
-          "source_tier": 2
-        }
-      ]
-    },
-    {
       "skill_id": "teamwork",
       "skill_name": "Teamwork",
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 5.555555555555555,
+      "skill_share": 5.357142857142857,
       "share_change": null,
-      "emerging_score": 0.3992,
+      "emerging_score": 0.392,
       "confidence": "low",
       "evidence_type": "calculated",
       "source_count": 3,
@@ -289,19 +281,58 @@
           "source_tier": 3
         },
         {
-          "source_id": "3d54c10ec4f02ed1",
-          "organization": "Bing",
-          "title": "Traditional Teamwork Frameworks Show Fragile Fit in Human-AI Design Collaboration",
-          "url": "https://bioengineer.org/traditional-teamwork-frameworks-show-fragile-fit-in-human-ai-design-collaboration/",
-          "publication_date": "2026-11-28",
-          "source_tier": 4
-        },
-        {
           "source_id": "a10d71013abba3bc",
           "organization": "Bing",
           "title": "Blind spots in human-AI teamwork pose serious risks, warns Talogy's Chief Scientist",
           "url": "https://finance.yahoo.com/technology/ai/articles/blind-spots-human-ai-teamwork-110400744.html",
           "publication_date": "2026-07-08",
+          "source_tier": 4
+        },
+        {
+          "source_id": "688f357ed2a1039c",
+          "organization": "Bing",
+          "title": "Will AI destroy teamwork?",
+          "url": "https://www.msn.com/en-us/technology/artificial-intelligence/will-ai-destroy-teamwork/ar-AA22BED9",
+          "publication_date": "2026-06-02",
+          "source_tier": 4
+        }
+      ]
+    },
+    {
+      "skill_id": "ai_literacy",
+      "skill_name": "AI Literacy",
+      "yoy_growth": null,
+      "mom_growth": null,
+      "rolling_12m_change": null,
+      "skill_share": 5.357142857142857,
+      "share_change": null,
+      "emerging_score": 0.3332,
+      "confidence": "low",
+      "evidence_type": "calculated",
+      "source_count": 3,
+      "sources": [
+        {
+          "source_id": "98ac8399219bfe8d",
+          "organization": "Bing",
+          "title": "World Economic Forum Report Names AI Literacy Top Core Job Skill",
+          "url": "https://www.msn.com/en-in/news/other/world-economic-forum-report-names-ai-literacy-top-core-job-skill/ar-AA2iPaQa",
+          "publication_date": "2026-12-04",
+          "source_tier": 4
+        },
+        {
+          "source_id": "1ffbb961f14cbd57",
+          "organization": "Bing",
+          "title": "AI literacy alone may not prepare UK workers for coming job market shifts",
+          "url": "https://phys.org/news/2026-12-ai-literacy-uk-workers-job.html",
+          "publication_date": "2026-12-04",
+          "source_tier": 4
+        },
+        {
+          "source_id": "d69e8da016f45a58",
+          "organization": "Bing",
+          "title": "Lilly Endowment's $12 million grant will benefit AI education at BSU",
+          "url": "https://www.msn.com/en-us/news/other/lilly-endowments-12-million-grant-will-benefit-ai-education-at-bsu/ar-AA2idHHN",
+          "publication_date": "2026-11-25",
           "source_tier": 4
         }
       ]
@@ -312,9 +343,9 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 3.7037037037037033,
+      "skill_share": 3.571428571428571,
       "share_change": null,
-      "emerging_score": 0.2197,
+      "emerging_score": 0.2217,
       "confidence": "medium",
       "evidence_type": "calculated",
       "source_count": 4,
@@ -354,47 +385,32 @@
       ]
     },
     {
-      "skill_id": "ai_collaboration",
-      "skill_name": "AI Collaboration",
+      "skill_id": "resilience",
+      "skill_name": "Resilience",
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 1.8518518518518516,
+      "skill_share": 1.7857142857142856,
       "share_change": null,
-      "emerging_score": 0.1656,
+      "emerging_score": 0.1696,
       "confidence": "low",
       "evidence_type": "calculated",
-      "source_count": 1,
+      "source_count": 2,
       "sources": [
         {
-          "source_id": "3d54c10ec4f02ed1",
-          "organization": "Bing",
-          "title": "Traditional Teamwork Frameworks Show Fragile Fit in Human-AI Design Collaboration",
-          "url": "https://bioengineer.org/traditional-teamwork-frameworks-show-fragile-fit-in-human-ai-design-collaboration/",
-          "publication_date": "2026-11-28",
-          "source_tier": 4
-        }
-      ]
-    },
-    {
-      "skill_id": "human_ai_collaboration",
-      "skill_name": "Human-AI Collaboration",
-      "yoy_growth": null,
-      "mom_growth": null,
-      "rolling_12m_change": null,
-      "skill_share": 1.8518518518518516,
-      "share_change": null,
-      "emerging_score": 0.1656,
-      "confidence": "low",
-      "evidence_type": "calculated",
-      "source_count": 1,
-      "sources": [
+          "source_id": "78a961e368730149",
+          "organization": "World Bank",
+          "title": "World Bank Open Data \u2014 unemployment_rate (SL.UEM.TOTL.ZS)",
+          "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
+          "publication_date": "2025-12-01",
+          "source_tier": 1
+        },
         {
-          "source_id": "3d54c10ec4f02ed1",
+          "source_id": "3ac4c369309694bf",
           "organization": "Bing",
-          "title": "Traditional Teamwork Frameworks Show Fragile Fit in Human-AI Design Collaboration",
-          "url": "https://bioengineer.org/traditional-teamwork-frameworks-show-fragile-fit-in-human-ai-design-collaboration/",
-          "publication_date": "2026-11-28",
+          "title": "Know AI, think creatively: What employers want from workers by 2032",
+          "url": "https://www.msn.com/en-in/news/other/know-ai-think-creatively-what-employers-want-from-workers-by-2032/ar-AA2iP1p6",
+          "publication_date": "2026-12-03",
           "source_tier": 4
         }
       ]
@@ -402,11 +418,15 @@
   ],
   "monthly_data": [
     {
-      "skill": "AI Collaboration",
+      "skill": "AI Literacy",
       "series": [
         {
           "month": "2026-11",
           "demand_index": 1.0
+        },
+        {
+          "month": "2026-12",
+          "demand_index": 2.0
         }
       ]
     },
@@ -416,6 +436,10 @@
         {
           "month": "2026-11",
           "demand_index": 3.0
+        },
+        {
+          "month": "2026-12",
+          "demand_index": 2.0
         }
       ]
     },
@@ -428,7 +452,7 @@
         },
         {
           "month": "2026-12",
-          "demand_index": 6.0
+          "demand_index": 1.0
         }
       ]
     },
@@ -437,7 +461,7 @@
       "series": [
         {
           "month": "2026-12",
-          "demand_index": 5.0
+          "demand_index": 4.0
         }
       ]
     },
@@ -445,11 +469,16 @@
       "skill": "Adaptability",
       "series": [
         {
-          "month": "2026-10",
-          "demand_index": 159293.0
-        },
-        {
           "month": "2026-11",
+          "demand_index": 159210.0
+        }
+      ]
+    },
+    {
+      "skill": "Resilience",
+      "series": [
+        {
+          "month": "2026-12",
           "demand_index": 1.0
         }
       ]
@@ -463,7 +492,7 @@
         },
         {
           "month": "2026-11",
-          "demand_index": 4.0
+          "demand_index": 5.0
         },
         {
           "month": "2026-12",
@@ -475,12 +504,16 @@
       "skill": "Teamwork",
       "series": [
         {
+          "month": "2026-06",
+          "demand_index": 1.0
+        },
+        {
           "month": "2026-07",
           "demand_index": 1.0
         },
         {
           "month": "2026-11",
-          "demand_index": 2.0
+          "demand_index": 1.0
         }
       ]
     },
@@ -489,7 +522,7 @@
       "series": [
         {
           "month": "2026-11",
-          "demand_index": 8.0
+          "demand_index": 7.0
         }
       ]
     },
@@ -497,17 +530,12 @@
       "skill": "Decision-Making",
       "series": [
         {
-          "month": "2026-11",
-          "demand_index": 7.0
-        }
-      ]
-    },
-    {
-      "skill": "Human-AI Collaboration",
-      "series": [
+          "month": "2026-08",
+          "demand_index": 1.0
+        },
         {
           "month": "2026-11",
-          "demand_index": 1.0
+          "demand_index": 8.0
         }
       ]
     }
@@ -515,33 +543,33 @@
   "industry_comparison": [
     {
       "industry": "general",
-      "count": 16,
-      "percentage": 29.6
+      "count": 17,
+      "percentage": 30.4
     },
     {
       "industry": "education",
-      "count": 16,
-      "percentage": 29.6
+      "count": 17,
+      "percentage": 30.4
     },
     {
       "industry": "technology",
-      "count": 10,
-      "percentage": 18.5
+      "count": 11,
+      "percentage": 19.6
     },
     {
       "industry": "government",
-      "count": 6,
-      "percentage": 11.1
+      "count": 5,
+      "percentage": 8.9
     },
     {
       "industry": "manufacturing",
       "count": 3,
-      "percentage": 5.6
+      "percentage": 5.4
     },
     {
       "industry": "finance",
       "count": 3,
-      "percentage": 5.6
+      "percentage": 5.4
     }
   ],
   "new_skills_detected": [],
@@ -582,6 +610,17 @@
       "source_tier": 1,
       "skills": [
         "Digital Literacy"
+      ]
+    },
+    {
+      "source_id": "40119199f99cb3cf",
+      "organization": "World Bank",
+      "title": "World Bank Open Data \u2014 labor_force_advanced_education (SL.TLF.ADVN.ZS)",
+      "url": "https://data.worldbank.org/indicator/SL.TLF.ADVN.ZS",
+      "publication_date": "2024-12-01",
+      "source_tier": 1,
+      "skills": [
+        "Learning Agility"
       ]
     },
     {
@@ -629,6 +668,17 @@
       ]
     },
     {
+      "source_id": "185972c0b1cb5cbb",
+      "organization": "World Bank",
+      "title": "World Bank Open Data \u2014 tertiary_enrollment_rate (SE.TER.ENRR)",
+      "url": "https://data.worldbank.org/indicator/SE.TER.ENRR",
+      "publication_date": "2024-12-01",
+      "source_tier": 1,
+      "skills": [
+        "Learning Agility"
+      ]
+    },
+    {
       "source_id": "78a961e368730149",
       "organization": "World Bank",
       "title": "World Bank Open Data \u2014 unemployment_rate (SL.UEM.TOTL.ZS)",
@@ -637,17 +687,6 @@
       "source_tier": 1,
       "skills": [
         "Resilience"
-      ]
-    },
-    {
-      "source_id": "d9481edd43e051a5",
-      "organization": "arXiv CS.AI",
-      "title": "A possible path towards intelligence",
-      "url": "https://arxiv.org/abs/2612.02533",
-      "publication_date": "2026-12-03",
-      "source_tier": 2,
-      "skills": [
-        "Creativity"
       ]
     },
     {
@@ -706,28 +745,6 @@
       ]
     },
     {
-      "source_id": "e25bbab061f15925",
-      "organization": "arXiv CS.AI",
-      "title": "EvidenceTree: An Auditable Confirmation Harness for Adaptive Scientific Agents",
-      "url": "https://arxiv.org/abs/2612.02770",
-      "publication_date": "2026-12-03",
-      "source_tier": 2,
-      "skills": [
-        "Presentation"
-      ]
-    },
-    {
-      "source_id": "2876ab3ab9e60e18",
-      "organization": "arXiv CS.AI",
-      "title": "HELIOS: Generative Multi-modal Imputation Preserves Turbulent Instability Signatures in Fusion Plasmas",
-      "url": "https://arxiv.org/abs/2612.02743",
-      "publication_date": "2026-12-03",
-      "source_tier": 2,
-      "skills": [
-        "Presentation"
-      ]
-    },
-    {
       "source_id": "b963043e10f90f2d",
       "organization": "IEEE Spectrum AI",
       "title": "IEEE Celebrates 10 Years of Incorporating Ethics Into AI Systems",
@@ -737,28 +754,6 @@
       "skills": [
         "Collaboration",
         "Leadership"
-      ]
-    },
-    {
-      "source_id": "56b36cfcc334818a",
-      "organization": "arXiv CS.AI",
-      "title": "LLM-Compiled Wiki versus RAG for Classroom Question Answering",
-      "url": "https://arxiv.org/abs/2612.02851",
-      "publication_date": "2026-12-03",
-      "source_tier": 2,
-      "skills": [
-        "Presentation"
-      ]
-    },
-    {
-      "source_id": "792d8677d86aff78",
-      "organization": "arXiv CS.AI",
-      "title": "Language as a First-Class Citizen in Multimodal Representation Learning",
-      "url": "https://arxiv.org/abs/2612.02712",
-      "publication_date": "2026-12-03",
-      "source_tier": 2,
-      "skills": [
-        "Presentation"
       ]
     },
     {
@@ -773,13 +768,25 @@
       ]
     },
     {
-      "source_id": "6b067d2002cefded",
+      "source_id": "2ccadd830c90c580",
       "organization": "arXiv CS.AI",
-      "title": "Nemotron 3.5 Embed and Rerank: Open State-of-the-Art Models for Multimodal and Multilingual Retrieval",
-      "url": "https://arxiv.org/abs/2612.02850",
-      "publication_date": "2026-12-03",
+      "title": "Paper2Frame: Framework-Conditioned Paper-to-Code Generation with Coding Agents",
+      "url": "https://arxiv.org/abs/2612.04688",
+      "publication_date": "2026-12-04",
       "source_tier": 2,
       "skills": [
+        "Communication"
+      ]
+    },
+    {
+      "source_id": "a22663b7ff7674e0",
+      "organization": "arXiv CS.AI",
+      "title": "Scholarly Communication Should Employ World Models to Make Implicit Knowledge Explicit",
+      "url": "https://arxiv.org/abs/2612.04593",
+      "publication_date": "2026-12-04",
+      "source_tier": 2,
+      "skills": [
+        "Communication",
         "Presentation"
       ]
     },
@@ -829,6 +836,17 @@
       ]
     },
     {
+      "source_id": "1ffbb961f14cbd57",
+      "organization": "Bing",
+      "title": "AI literacy alone may not prepare UK workers for coming job market shifts",
+      "url": "https://phys.org/news/2026-12-ai-literacy-uk-workers-job.html",
+      "publication_date": "2026-12-04",
+      "source_tier": 4,
+      "skills": [
+        "AI Literacy"
+      ]
+    },
+    {
       "source_id": "a10d71013abba3bc",
       "organization": "Bing",
       "title": "Blind spots in human-AI teamwork pose serious risks, warns Talogy's Chief Scientist",
@@ -837,6 +855,29 @@
       "source_tier": 4,
       "skills": [
         "Teamwork"
+      ]
+    },
+    {
+      "source_id": "3ac4c369309694bf",
+      "organization": "Bing",
+      "title": "Know AI, think creatively: What employers want from workers by 2032",
+      "url": "https://www.msn.com/en-in/news/other/know-ai-think-creatively-what-employers-want-from-workers-by-2032/ar-AA2iP1p6",
+      "publication_date": "2026-12-03",
+      "source_tier": 4,
+      "skills": [
+        "Resilience"
+      ]
+    },
+    {
+      "source_id": "d69e8da016f45a58",
+      "organization": "Bing",
+      "title": "Lilly Endowment's $12 million grant will benefit AI education at BSU",
+      "url": "https://www.msn.com/en-us/news/other/lilly-endowments-12-million-grant-will-benefit-ai-education-at-bsu/ar-AA2idHHN",
+      "publication_date": "2026-11-25",
+      "source_tier": 4,
+      "skills": [
+        "AI Literacy",
+        "Decision-Making"
       ]
     },
     {
@@ -851,6 +892,17 @@
       ]
     },
     {
+      "source_id": "74af4c29cbea93d6",
+      "organization": "Bing",
+      "title": "The AI Training Crisis Is Becoming A Leadership Failure",
+      "url": "https://www.forbes.com/sites/michaeledmondson/2026/11/24/the-ai-training-crisis-is-becoming-a-leadership-failure/",
+      "publication_date": "2026-11-24",
+      "source_tier": 4,
+      "skills": [
+        "Leadership"
+      ]
+    },
+    {
       "source_id": "089b1936ed5ec4fc",
       "organization": "Bing",
       "title": "The skills people still perform better than AI, according to workplace experts",
@@ -862,17 +914,36 @@
       ]
     },
     {
-      "source_id": "3d54c10ec4f02ed1",
+      "source_id": "5047cd4e6bb1db9b",
       "organization": "Bing",
-      "title": "Traditional Teamwork Frameworks Show Fragile Fit in Human-AI Design Collaboration",
-      "url": "https://bioengineer.org/traditional-teamwork-frameworks-show-fragile-fit-in-human-ai-design-collaboration/",
-      "publication_date": "2026-11-28",
+      "title": "What Does Responsible AI in HR Truly Look Like?",
+      "url": "https://www.shrm.org/in/topics-tools/news/blogs/what-does-responsible-ai-in-hr-truly-look-like",
+      "publication_date": "2026-08-23",
       "source_tier": 4,
       "skills": [
-        "AI Collaboration",
-        "Collaboration",
-        "Human-AI Collaboration",
+        "Decision-Making"
+      ]
+    },
+    {
+      "source_id": "688f357ed2a1039c",
+      "organization": "Bing",
+      "title": "Will AI destroy teamwork?",
+      "url": "https://www.msn.com/en-us/technology/artificial-intelligence/will-ai-destroy-teamwork/ar-AA22BED9",
+      "publication_date": "2026-06-02",
+      "source_tier": 4,
+      "skills": [
         "Teamwork"
+      ]
+    },
+    {
+      "source_id": "98ac8399219bfe8d",
+      "organization": "Bing",
+      "title": "World Economic Forum Report Names AI Literacy Top Core Job Skill",
+      "url": "https://www.msn.com/en-in/news/other/world-economic-forum-report-names-ai-literacy-top-core-job-skill/ar-AA2iPaQa",
+      "publication_date": "2026-12-04",
+      "source_tier": 4,
+      "skills": [
+        "AI Literacy"
       ]
     }
   ]
