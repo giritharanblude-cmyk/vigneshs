@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-05T21:26:44.167396",
+  "generated_at": "2026-12-06T21:27:24.171718",
   "total_skills": 31,
   "emerging_skills": 4,
   "increasing_skills": 8,
   "declining_skills": 2,
-  "new_evidence_items": 44,
-  "sources_analyzed": 99,
+  "new_evidence_items": 46,
+  "sources_analyzed": 100,
   "industries_tracked": 6,
   "countries_tracked": 3,
   "trends": [
@@ -15,9 +15,9 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 18.867924528301888,
+      "skill_share": 18.181818181818183,
       "share_change": null,
-      "emerging_score": 0.6911,
+      "emerging_score": 0.691,
       "confidence": "medium",
       "evidence_type": "calculated",
       "source_count": 5,
@@ -70,12 +70,12 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 15.09433962264151,
+      "skill_share": 16.363636363636363,
       "share_change": null,
-      "emerging_score": 0.6197,
+      "emerging_score": 0.6432,
       "confidence": "medium",
       "evidence_type": "calculated",
-      "source_count": 3,
+      "source_count": 4,
       "sources": [
         {
           "source_id": "360a5cf008ebe7bc",
@@ -100,6 +100,14 @@
           "url": "https://www.msn.com/en-us/news/other/lilly-endowments-12-million-grant-will-benefit-ai-education-at-bsu/ar-AA2idHHN",
           "publication_date": "2026-11-25",
           "source_tier": 4
+        },
+        {
+          "source_id": "5047cd4e6bb1db9b",
+          "organization": "Bing",
+          "title": "What Does Responsible AI in HR Truly Look Like?",
+          "url": "https://www.shrm.org/in/topics-tools/news/blogs/what-does-responsible-ai-in-hr-truly-look-like",
+          "publication_date": "2026-08-23",
+          "source_tier": 4
         }
       ]
     },
@@ -109,9 +117,9 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 13.20754716981132,
+      "skill_share": 12.727272727272727,
       "share_change": null,
-      "emerging_score": 0.5853,
+      "emerging_score": 0.5852,
       "confidence": "high",
       "evidence_type": "calculated",
       "source_count": 3,
@@ -148,9 +156,9 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 7.547169811320755,
+      "skill_share": 7.2727272727272725,
       "share_change": null,
-      "emerging_score": 0.517,
+      "emerging_score": 0.5168,
       "confidence": "high",
       "evidence_type": "calculated",
       "source_count": 2,
@@ -179,13 +187,21 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 7.547169811320755,
+      "skill_share": 9.090909090909092,
       "share_change": null,
-      "emerging_score": 0.4409,
+      "emerging_score": 0.4985,
       "confidence": "low",
       "evidence_type": "calculated",
-      "source_count": 4,
+      "source_count": 5,
       "sources": [
+        {
+          "source_id": "bdca2e2507b6fa58",
+          "organization": "Bing",
+          "title": "UAE jobs: AI literacy to dominate skills by 2032 as employers plan bigger workforces, says WEF",
+          "url": "https://www.msn.com/en-ae/money/news/uae-jobs-ai-literacy-to-dominate-skills-by-2032-as-employers-plan-bigger-workforces-says-wef/ar-AA2iXqGT",
+          "publication_date": "2026-12-06",
+          "source_tier": 4
+        },
         {
           "source_id": "98ac8399219bfe8d",
           "organization": "Bing",
@@ -226,9 +242,9 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 5.660377358490567,
+      "skill_share": 5.454545454545454,
       "share_change": null,
-      "emerging_score": 0.4253,
+      "emerging_score": 0.4252,
       "confidence": "high",
       "evidence_type": "calculated",
       "source_count": 2,
@@ -257,9 +273,9 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 5.660377358490567,
+      "skill_share": 5.454545454545454,
       "share_change": null,
-      "emerging_score": 0.3919,
+      "emerging_score": 0.3918,
       "confidence": "low",
       "evidence_type": "calculated",
       "source_count": 3,
@@ -296,9 +312,9 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 3.7735849056603774,
+      "skill_share": 3.6363636363636362,
       "share_change": null,
-      "emerging_score": 0.3378,
+      "emerging_score": 0.3377,
       "confidence": "medium",
       "evidence_type": "calculated",
       "source_count": 1,
@@ -319,9 +335,9 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 3.7735849056603774,
+      "skill_share": 3.6363636363636362,
       "share_change": null,
-      "emerging_score": 0.2216,
+      "emerging_score": 0.2215,
       "confidence": "medium",
       "evidence_type": "calculated",
       "source_count": 4,
@@ -366,9 +382,9 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 1.8867924528301887,
+      "skill_share": 1.8181818181818181,
       "share_change": null,
-      "emerging_score": 0.1695,
+      "emerging_score": 0.1693,
       "confidence": "low",
       "evidence_type": "calculated",
       "source_count": 2,
@@ -402,7 +418,7 @@
         },
         {
           "month": "2026-12",
-          "demand_index": 3.0
+          "demand_index": 4.0
         }
       ]
     },
@@ -498,6 +514,10 @@
       "skill": "Decision-Making",
       "series": [
         {
+          "month": "2026-08",
+          "demand_index": 1.0
+        },
+        {
           "month": "2026-11",
           "demand_index": 8.0
         }
@@ -507,33 +527,33 @@
   "industry_comparison": [
     {
       "industry": "general",
-      "count": 17,
-      "percentage": 32.1
+      "count": 19,
+      "percentage": 34.5
     },
     {
       "industry": "education",
       "count": 14,
-      "percentage": 26.4
+      "percentage": 25.5
     },
     {
       "industry": "technology",
       "count": 11,
-      "percentage": 20.8
+      "percentage": 20.0
     },
     {
       "industry": "government",
       "count": 5,
-      "percentage": 9.4
+      "percentage": 9.1
     },
     {
       "industry": "manufacturing",
       "count": 3,
-      "percentage": 5.7
+      "percentage": 5.5
     },
     {
       "industry": "finance",
       "count": 3,
-      "percentage": 5.7
+      "percentage": 5.5
     }
   ],
   "new_skills_detected": [],
@@ -863,6 +883,28 @@
       "source_tier": 4,
       "skills": [
         "Leadership"
+      ]
+    },
+    {
+      "source_id": "bdca2e2507b6fa58",
+      "organization": "Bing",
+      "title": "UAE jobs: AI literacy to dominate skills by 2032 as employers plan bigger workforces, says WEF",
+      "url": "https://www.msn.com/en-ae/money/news/uae-jobs-ai-literacy-to-dominate-skills-by-2032-as-employers-plan-bigger-workforces-says-wef/ar-AA2iXqGT",
+      "publication_date": "2026-12-06",
+      "source_tier": 4,
+      "skills": [
+        "AI Literacy"
+      ]
+    },
+    {
+      "source_id": "5047cd4e6bb1db9b",
+      "organization": "Bing",
+      "title": "What Does Responsible AI in HR Truly Look Like?",
+      "url": "https://www.shrm.org/in/topics-tools/news/blogs/what-does-responsible-ai-in-hr-truly-look-like",
+      "publication_date": "2026-08-23",
+      "source_tier": 4,
+      "skills": [
+        "Decision-Making"
       ]
     },
     {
