@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-09T00:16:51.479041",
+  "generated_at": "2026-12-10T04:29:49.873481",
   "total_skills": 31,
-  "emerging_skills": 6,
-  "increasing_skills": 10,
-  "declining_skills": 3,
-  "new_evidence_items": 59,
-  "sources_analyzed": 117,
+  "emerging_skills": 5,
+  "increasing_skills": 8,
+  "declining_skills": 4,
+  "new_evidence_items": 58,
+  "sources_analyzed": 119,
   "industries_tracked": 8,
   "countries_tracked": 3,
   "trends": [
@@ -15,9 +15,9 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 14.705882352941178,
+      "skill_share": 14.925373134328357,
       "share_change": null,
-      "emerging_score": 0.6931,
+      "emerging_score": 0.693,
       "confidence": "medium",
       "evidence_type": "calculated",
       "source_count": 5,
@@ -70,19 +70,19 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 16.176470588235293,
+      "skill_share": 17.91044776119403,
       "share_change": null,
-      "emerging_score": 0.6591,
+      "emerging_score": 0.6693,
       "confidence": "medium",
       "evidence_type": "calculated",
-      "source_count": 6,
+      "source_count": 5,
       "sources": [
         {
-          "source_id": "fa45d3317daf9d11",
-          "organization": "arXiv CS.AI",
-          "title": "The optimal solution to the wrong problem? Rethinking human-AI collaboration in optimization modeling",
-          "url": "https://arxiv.org/abs/2612.08245",
-          "publication_date": "2026-12-08",
+          "source_id": "e62d867823c83e33",
+          "organization": "IEEE Spectrum AI",
+          "title": "New Data Center Demos an Energy-Saving Mode",
+          "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+          "publication_date": "2026-12-09",
           "source_tier": 2
         },
         {
@@ -110,14 +110,6 @@
           "source_tier": 2
         },
         {
-          "source_id": "fa2b78a8be33e92e",
-          "organization": "Bing",
-          "title": "As AI Reshapes Entry-Level Work, Handy and Empressa Expand Career Opportunities for At-Promise Young Adults",
-          "url": "https://www.dispatch.com/press-release/story/275595/as-ai-reshapes-entry-level-work-handy-and-empressa-expand-career-opportunities-for-at-promise-young-adults/",
-          "publication_date": "2026-12-07",
-          "source_tier": 4
-        },
-        {
           "source_id": "688f357ed2a1039c",
           "organization": "Bing",
           "title": "Will AI destroy teamwork?",
@@ -133,35 +125,35 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 14.705882352941178,
+      "skill_share": 14.925373134328357,
       "share_change": null,
-      "emerging_score": 0.6406,
+      "emerging_score": 0.6604,
       "confidence": "high",
       "evidence_type": "calculated",
       "source_count": 5,
       "sources": [
         {
-          "source_id": "adac285fb56c0269",
+          "source_id": "a2abadb2c2d7f65e",
           "organization": "arXiv CS.AI",
-          "title": "Answer Set Programs with Intensional Functions and Aggregates",
-          "url": "https://arxiv.org/abs/2612.08207",
-          "publication_date": "2026-12-08",
+          "title": "Can Large Language Models Pilot UAVs? A Capability-Boundary Study",
+          "url": "https://arxiv.org/abs/2612.11870",
+          "publication_date": "2026-12-09",
           "source_tier": 2
         },
         {
-          "source_id": "1283197db20e2759",
+          "source_id": "923dde95924327ee",
           "organization": "arXiv CS.AI",
-          "title": "A Common Decomposition of Errors in User Simulation",
-          "url": "https://arxiv.org/abs/2612.08240",
-          "publication_date": "2026-12-08",
+          "title": "Do Internal Representations Reveal Hallucinations? Predictive, Geometric, and Intervention Evidence Across LLMs",
+          "url": "https://arxiv.org/abs/2612.11983",
+          "publication_date": "2026-12-09",
           "source_tier": 2
         },
         {
-          "source_id": "aa21d8107b541a0b",
+          "source_id": "6bc40fdf58d03119",
           "organization": "arXiv CS.AI",
-          "title": "Geometry and Causal Effects of Truth Directions During Roleplay",
-          "url": "https://arxiv.org/abs/2612.08258",
-          "publication_date": "2026-12-08",
+          "title": "Laminar: Querying Biology at Any Scale with Tissue Embedding Fields",
+          "url": "https://arxiv.org/abs/2612.12003",
+          "publication_date": "2026-12-09",
           "source_tier": 2
         },
         {
@@ -188,9 +180,9 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 7.352941176470589,
+      "skill_share": 7.462686567164178,
       "share_change": null,
-      "emerging_score": 0.5864,
+      "emerging_score": 0.5863,
       "confidence": "medium",
       "evidence_type": "calculated",
       "source_count": 4,
@@ -230,45 +222,14 @@
       ]
     },
     {
-      "skill_id": "decision_making",
-      "skill_name": "Decision-Making",
-      "yoy_growth": null,
-      "mom_growth": null,
-      "rolling_12m_change": null,
-      "skill_share": 5.88235294117647,
-      "share_change": null,
-      "emerging_score": 0.525,
-      "confidence": "medium",
-      "evidence_type": "calculated",
-      "source_count": 2,
-      "sources": [
-        {
-          "source_id": "360a5cf008ebe7bc",
-          "organization": "IEEE Spectrum AI",
-          "title": "AI Companies Develop Decision Models to Avoid Hallucinations",
-          "url": "https://spectrum.ieee.org/typesafe-ai-hallucination-decision-models",
-          "publication_date": "2026-11-16",
-          "source_tier": 2
-        },
-        {
-          "source_id": "f61156b731afc64c",
-          "organization": "Bing",
-          "title": "Driving AI Transformation Through Responsibility, Ethics, and Governance",
-          "url": "https://hbr.org/sponsored/2026/10/driving-ai-transformation-through-responsibility-ethics-and-governance",
-          "publication_date": "2026-10-12",
-          "source_tier": 4
-        }
-      ]
-    },
-    {
       "skill_id": "creativity",
       "skill_name": "Creativity",
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 5.88235294117647,
+      "skill_share": 5.970149253731343,
       "share_change": null,
-      "emerging_score": 0.5164,
+      "emerging_score": 0.5163,
       "confidence": "high",
       "evidence_type": "calculated",
       "source_count": 2,
@@ -297,27 +258,27 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 7.352941176470589,
+      "skill_share": 7.462686567164178,
       "share_change": null,
-      "emerging_score": 0.4489,
+      "emerging_score": 0.4988,
       "confidence": "low",
       "evidence_type": "calculated",
       "source_count": 5,
       "sources": [
+        {
+          "source_id": "3de7d5c5b5e3473d",
+          "organization": "Bing",
+          "title": "From AI literacy to creative thinking: Top skills employers will value in 2027, according to WEF report",
+          "url": "https://www.moneycontrol.com/education/from-ai-literacy-to-creative-thinking-top-skills-employers-will-value-in-2027-according-to-wef-report-article-14099523.html",
+          "publication_date": "2026-12-08",
+          "source_tier": 4
+        },
         {
           "source_id": "10a5be60aa9152e7",
           "organization": "Bing",
           "title": "Employers Rank AI Skills Last For Graduates. But Don\u2019t Be Fooled.",
           "url": "https://www.forbes.com/sites/danfitzpatrick/2026/12/07/employers-rank-ai-skills-last-for-graduates-but-dont-be-fooled/",
           "publication_date": "2026-12-07",
-          "source_tier": 4
-        },
-        {
-          "source_id": "bdca2e2507b6fa58",
-          "organization": "Bing",
-          "title": "UAE jobs: AI literacy to dominate skills by 2032 as employers plan bigger workforces, says WEF",
-          "url": "https://www.msn.com/en-ae/news/other/uae-jobs-ai-literacy-to-dominate-skills-by-2032-as-employers-plan-bigger-workforces-says-wef/ar-AA2iXqGT",
-          "publication_date": "2026-12-06",
           "source_tier": 4
         },
         {
@@ -329,10 +290,10 @@
           "source_tier": 4
         },
         {
-          "source_id": "3022c9d43cc0d510",
+          "source_id": "98ac8399219bfe8d",
           "organization": "Bing",
-          "title": "AI literacy emerges as top workplace skill, 82% of employers expect demand to rise by 2032: WEF",
-          "url": "https://hr.economictimes.indiatimes.com/news/ai-in-hr/ai-literacy-emerges-as-top-workplace-skill-82-of-employers-expect-demand-to-rise-by-2032-wef/136453606",
+          "title": "World Economic Forum Report Names AI Literacy Top Core Job Skill",
+          "url": "https://www.msn.com/en-in/news/other/world-economic-forum-report-names-ai-literacy-top-core-job-skill/ar-AA2iPaQa",
           "publication_date": "2026-12-04",
           "source_tier": 4
         },
@@ -347,14 +308,37 @@
       ]
     },
     {
+      "skill_id": "decision_making",
+      "skill_name": "Decision-Making",
+      "yoy_growth": null,
+      "mom_growth": null,
+      "rolling_12m_change": null,
+      "skill_share": 4.477611940298507,
+      "share_change": null,
+      "emerging_score": 0.4247,
+      "confidence": "high",
+      "evidence_type": "calculated",
+      "source_count": 1,
+      "sources": [
+        {
+          "source_id": "360a5cf008ebe7bc",
+          "organization": "IEEE Spectrum AI",
+          "title": "AI Companies Develop Decision Models to Avoid Hallucinations",
+          "url": "https://spectrum.ieee.org/typesafe-ai-hallucination-decision-models",
+          "publication_date": "2026-11-16",
+          "source_tier": 2
+        }
+      ]
+    },
+    {
       "skill_id": "teamwork",
       "skill_name": "Teamwork",
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 4.411764705882353,
+      "skill_share": 4.477611940298507,
       "share_change": null,
-      "emerging_score": 0.3899,
+      "emerging_score": 0.3898,
       "confidence": "low",
       "evidence_type": "calculated",
       "source_count": 3,
@@ -386,117 +370,17 @@
       ]
     },
     {
-      "skill_id": "ai_collaboration",
-      "skill_name": "AI Collaboration",
-      "yoy_growth": null,
-      "mom_growth": null,
-      "rolling_12m_change": null,
-      "skill_share": 2.941176470588235,
-      "share_change": null,
-      "emerging_score": 0.3414,
-      "confidence": "medium",
-      "evidence_type": "calculated",
-      "source_count": 1,
-      "sources": [
-        {
-          "source_id": "fa45d3317daf9d11",
-          "organization": "arXiv CS.AI",
-          "title": "The optimal solution to the wrong problem? Rethinking human-AI collaboration in optimization modeling",
-          "url": "https://arxiv.org/abs/2612.08245",
-          "publication_date": "2026-12-08",
-          "source_tier": 2
-        }
-      ]
-    },
-    {
-      "skill_id": "human_ai_collaboration",
-      "skill_name": "Human-AI Collaboration",
-      "yoy_growth": null,
-      "mom_growth": null,
-      "rolling_12m_change": null,
-      "skill_share": 2.941176470588235,
-      "share_change": null,
-      "emerging_score": 0.3414,
-      "confidence": "medium",
-      "evidence_type": "calculated",
-      "source_count": 1,
-      "sources": [
-        {
-          "source_id": "fa45d3317daf9d11",
-          "organization": "arXiv CS.AI",
-          "title": "The optimal solution to the wrong problem? Rethinking human-AI collaboration in optimization modeling",
-          "url": "https://arxiv.org/abs/2612.08245",
-          "publication_date": "2026-12-08",
-          "source_tier": 2
-        }
-      ]
-    },
-    {
-      "skill_id": "critical_thinking",
-      "skill_name": "Critical Thinking",
-      "yoy_growth": null,
-      "mom_growth": null,
-      "rolling_12m_change": null,
-      "skill_share": 1.4705882352941175,
-      "share_change": null,
-      "emerging_score": 0.1689,
-      "confidence": "low",
-      "evidence_type": "calculated",
-      "source_count": 1,
-      "sources": [
-        {
-          "source_id": "966f3c71d82475fd",
-          "organization": "Bing",
-          "title": "Recentering Human Skills in the AI Era: Employers Seek Critical Thinkers",
-          "url": "https://www.thehrdigest.com/recentering-human-skills-in-the-ai-era-employers-seek-critical-thinkers/",
-          "publication_date": "2026-12-03",
-          "source_tier": 4
-        }
-      ]
-    },
-    {
-      "skill_id": "resilience",
-      "skill_name": "Resilience",
-      "yoy_growth": null,
-      "mom_growth": null,
-      "rolling_12m_change": null,
-      "skill_share": 1.4705882352941175,
-      "share_change": null,
-      "emerging_score": 0.1689,
-      "confidence": "low",
-      "evidence_type": "calculated",
-      "source_count": 2,
-      "sources": [
-        {
-          "source_id": "78a961e368730149",
-          "organization": "World Bank",
-          "title": "World Bank Open Data \u2014 unemployment_rate (SL.UEM.TOTL.ZS)",
-          "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
-          "publication_date": "2025-12-01",
-          "source_tier": 1
-        },
-        {
-          "source_id": "3ac4c369309694bf",
-          "organization": "Bing",
-          "title": "Know AI, think creatively: What employers want from workers by 2032",
-          "url": "https://www.msn.com/en-in/money/general/know-ai-think-creatively-what-employers-want-from-workers-by-2032/ar-AA2iP1p6",
-          "publication_date": "2026-12-03",
-          "source_tier": 4
-        }
-      ]
-    },
-    {
       "skill_id": "adaptability",
       "skill_name": "Adaptability",
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 1.4705882352941175,
+      "skill_share": 4.477611940298507,
       "share_change": null,
-      "emerging_score": 0.1523,
+      "emerging_score": 0.2935,
       "confidence": "medium",
       "evidence_type": "calculated",
-      "source_count": 3,
+      "source_count": 5,
       "sources": [
         {
           "source_id": "c18a7b729bc1a00c",
@@ -521,6 +405,107 @@
           "url": "https://data.worldbank.org/indicator/TX.VAL.TECH.MF.ZS",
           "publication_date": "2024-12-01",
           "source_tier": 1
+        },
+        {
+          "source_id": "3de7d5c5b5e3473d",
+          "organization": "Bing",
+          "title": "From AI literacy to creative thinking: Top skills employers will value in 2027, according to WEF report",
+          "url": "https://www.moneycontrol.com/education/from-ai-literacy-to-creative-thinking-top-skills-employers-will-value-in-2027-according-to-wef-report-article-14099523.html",
+          "publication_date": "2026-12-08",
+          "source_tier": 4
+        },
+        {
+          "source_id": "3909e4303f7eda20",
+          "organization": "Bing",
+          "title": "RecruitTech Summit urges skills-based hiring as AI changes workplace demands",
+          "url": "https://www.msn.com/en-xl/africa/nigeria/recruittech-summit-urges-skills-based-hiring-as-ai-changes-workplace-demands/ar-AA2i2kOy",
+          "publication_date": "2026-11-23",
+          "source_tier": 4
+        }
+      ]
+    },
+    {
+      "skill_id": "critical_thinking",
+      "skill_name": "Critical Thinking",
+      "yoy_growth": null,
+      "mom_growth": null,
+      "rolling_12m_change": null,
+      "skill_share": 1.4925373134328357,
+      "share_change": null,
+      "emerging_score": 0.1688,
+      "confidence": "low",
+      "evidence_type": "calculated",
+      "source_count": 1,
+      "sources": [
+        {
+          "source_id": "966f3c71d82475fd",
+          "organization": "Bing",
+          "title": "Recentering Human Skills in the AI Era: Employers Seek Critical Thinkers",
+          "url": "https://www.thehrdigest.com/recentering-human-skills-in-the-ai-era-employers-seek-critical-thinkers/",
+          "publication_date": "2026-12-03",
+          "source_tier": 4
+        }
+      ]
+    },
+    {
+      "skill_id": "analytical_thinking",
+      "skill_name": "Analytical Thinking",
+      "yoy_growth": null,
+      "mom_growth": null,
+      "rolling_12m_change": null,
+      "skill_share": 1.4925373134328357,
+      "share_change": null,
+      "emerging_score": 0.1688,
+      "confidence": "low",
+      "evidence_type": "calculated",
+      "source_count": 2,
+      "sources": [
+        {
+          "source_id": "c560179944135ecb",
+          "organization": "World Bank",
+          "title": "World Bank Open Data \u2014 research_output (IP.JRN.ARTC.SC)",
+          "url": "https://data.worldbank.org/indicator/IP.JRN.ARTC.SC",
+          "publication_date": "2023-12-01",
+          "source_tier": 1
+        },
+        {
+          "source_id": "3de7d5c5b5e3473d",
+          "organization": "Bing",
+          "title": "From AI literacy to creative thinking: Top skills employers will value in 2027, according to WEF report",
+          "url": "https://www.moneycontrol.com/education/from-ai-literacy-to-creative-thinking-top-skills-employers-will-value-in-2027-according-to-wef-report-article-14099523.html",
+          "publication_date": "2026-12-08",
+          "source_tier": 4
+        }
+      ]
+    },
+    {
+      "skill_id": "resilience",
+      "skill_name": "Resilience",
+      "yoy_growth": null,
+      "mom_growth": null,
+      "rolling_12m_change": null,
+      "skill_share": 1.4925373134328357,
+      "share_change": null,
+      "emerging_score": 0.1688,
+      "confidence": "low",
+      "evidence_type": "calculated",
+      "source_count": 2,
+      "sources": [
+        {
+          "source_id": "78a961e368730149",
+          "organization": "World Bank",
+          "title": "World Bank Open Data \u2014 unemployment_rate (SL.UEM.TOTL.ZS)",
+          "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
+          "publication_date": "2025-12-01",
+          "source_tier": 1
+        },
+        {
+          "source_id": "3ac4c369309694bf",
+          "organization": "Bing",
+          "title": "Know AI, think creatively: What employers want from workers by 2032",
+          "url": "https://www.msn.com/en-in/technology/artificial-intelligence/know-ai-think-creatively-what-employers-want-from-workers-by-2032/ar-AA2iP1p6",
+          "publication_date": "2026-12-03",
+          "source_tier": 4
         }
       ]
     }
@@ -536,16 +521,16 @@
       ]
     },
     {
-      "skill": "AI Collaboration",
+      "skill": "Critical Thinking",
       "series": [
         {
           "month": "2026-12",
-          "demand_index": 2.0
+          "demand_index": 1.0
         }
       ]
     },
     {
-      "skill": "Critical Thinking",
+      "skill": "Analytical Thinking",
       "series": [
         {
           "month": "2026-12",
@@ -593,7 +578,11 @@
       "series": [
         {
           "month": "2026-11",
-          "demand_index": 159209.0
+          "demand_index": 159210.0
+        },
+        {
+          "month": "2026-12",
+          "demand_index": 1.0
         }
       ]
     },
@@ -649,7 +638,7 @@
         },
         {
           "month": "2026-12",
-          "demand_index": 3.0
+          "demand_index": 4.0
         }
       ]
     },
@@ -657,21 +646,8 @@
       "skill": "Decision-Making",
       "series": [
         {
-          "month": "2026-10",
-          "demand_index": 1.0
-        },
-        {
           "month": "2026-11",
           "demand_index": 3.0
-        }
-      ]
-    },
-    {
-      "skill": "Human-AI Collaboration",
-      "series": [
-        {
-          "month": "2026-12",
-          "demand_index": 2.0
         }
       ]
     }
@@ -679,33 +655,33 @@
   "industry_comparison": [
     {
       "industry": "general",
-      "count": 26,
-      "percentage": 38.2
-    },
-    {
-      "industry": "technology",
-      "count": 14,
-      "percentage": 20.6
+      "count": 23,
+      "percentage": 34.3
     },
     {
       "industry": "education",
+      "count": 16,
+      "percentage": 23.9
+    },
+    {
+      "industry": "technology",
       "count": 13,
-      "percentage": 19.1
+      "percentage": 19.4
     },
     {
       "industry": "government",
-      "count": 8,
-      "percentage": 11.8
+      "count": 6,
+      "percentage": 9.0
+    },
+    {
+      "industry": "manufacturing",
+      "count": 4,
+      "percentage": 6.0
     },
     {
       "industry": "finance",
       "count": 3,
-      "percentage": 4.4
-    },
-    {
-      "industry": "manufacturing",
-      "count": 2,
-      "percentage": 2.9
+      "percentage": 4.5
     },
     {
       "industry": "retail",
@@ -720,9 +696,9 @@
   ],
   "new_skills_detected": [],
   "evidence_confidence": {
-    "high": 2,
-    "medium": 7,
-    "low": 22
+    "high": 3,
+    "medium": 4,
+    "low": 24
   },
   "sources": [
     {
@@ -836,17 +812,6 @@
       ]
     },
     {
-      "source_id": "1283197db20e2759",
-      "organization": "arXiv CS.AI",
-      "title": "A Common Decomposition of Errors in User Simulation",
-      "url": "https://arxiv.org/abs/2612.08240",
-      "publication_date": "2026-12-08",
-      "source_tier": 2,
-      "skills": [
-        "Presentation"
-      ]
-    },
-    {
       "source_id": "360a5cf008ebe7bc",
       "organization": "IEEE Spectrum AI",
       "title": "AI Companies Develop Decision Models to Avoid Hallucinations",
@@ -902,17 +867,6 @@
       ]
     },
     {
-      "source_id": "adac285fb56c0269",
-      "organization": "arXiv CS.AI",
-      "title": "Answer Set Programs with Intensional Functions and Aggregates",
-      "url": "https://arxiv.org/abs/2612.08207",
-      "publication_date": "2026-12-08",
-      "source_tier": 2,
-      "skills": [
-        "Presentation"
-      ]
-    },
-    {
       "source_id": "b633ed930eb3b6af",
       "organization": "IEEE Spectrum AI",
       "title": "Brazil Bets on Building Its Own AI Capabilities",
@@ -924,11 +878,22 @@
       ]
     },
     {
-      "source_id": "aa21d8107b541a0b",
+      "source_id": "a2abadb2c2d7f65e",
       "organization": "arXiv CS.AI",
-      "title": "Geometry and Causal Effects of Truth Directions During Roleplay",
-      "url": "https://arxiv.org/abs/2612.08258",
-      "publication_date": "2026-12-08",
+      "title": "Can Large Language Models Pilot UAVs? A Capability-Boundary Study",
+      "url": "https://arxiv.org/abs/2612.11870",
+      "publication_date": "2026-12-09",
+      "source_tier": 2,
+      "skills": [
+        "Presentation"
+      ]
+    },
+    {
+      "source_id": "923dde95924327ee",
+      "organization": "arXiv CS.AI",
+      "title": "Do Internal Representations Reveal Hallucinations? Predictive, Geometric, and Intervention Evidence Across LLMs",
+      "url": "https://arxiv.org/abs/2612.11983",
+      "publication_date": "2026-12-09",
       "source_tier": 2,
       "skills": [
         "Presentation"
@@ -947,11 +912,33 @@
       ]
     },
     {
+      "source_id": "6bc40fdf58d03119",
+      "organization": "arXiv CS.AI",
+      "title": "Laminar: Querying Biology at Any Scale with Tissue Embedding Fields",
+      "url": "https://arxiv.org/abs/2612.12003",
+      "publication_date": "2026-12-09",
+      "source_tier": 2,
+      "skills": [
+        "Presentation"
+      ]
+    },
+    {
       "source_id": "7f87a6cc2629d3b3",
       "organization": "IEEE Spectrum AI",
       "title": "Meet Shepherd, the Meta-Agent Keeping Rogue AI in Check",
       "url": "https://spectrum.ieee.org/ai-agent-manager",
       "publication_date": "2026-11-19",
+      "source_tier": 2,
+      "skills": [
+        "Collaboration"
+      ]
+    },
+    {
+      "source_id": "e62d867823c83e33",
+      "organization": "IEEE Spectrum AI",
+      "title": "New Data Center Demos an Energy-Saving Mode",
+      "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+      "publication_date": "2026-12-09",
       "source_tier": 2,
       "skills": [
         "Collaboration"
@@ -966,19 +953,6 @@
       "source_tier": 2,
       "skills": [
         "Creativity"
-      ]
-    },
-    {
-      "source_id": "fa45d3317daf9d11",
-      "organization": "arXiv CS.AI",
-      "title": "The optimal solution to the wrong problem? Rethinking human-AI collaboration in optimization modeling",
-      "url": "https://arxiv.org/abs/2612.08245",
-      "publication_date": "2026-12-08",
-      "source_tier": 2,
-      "skills": [
-        "AI Collaboration",
-        "Collaboration",
-        "Human-AI Collaboration"
       ]
     },
     {
@@ -1027,28 +1001,6 @@
       ]
     },
     {
-      "source_id": "3022c9d43cc0d510",
-      "organization": "Bing",
-      "title": "AI literacy emerges as top workplace skill, 82% of employers expect demand to rise by 2032: WEF",
-      "url": "https://hr.economictimes.indiatimes.com/news/ai-in-hr/ai-literacy-emerges-as-top-workplace-skill-82-of-employers-expect-demand-to-rise-by-2032-wef/136453606",
-      "publication_date": "2026-12-04",
-      "source_tier": 4,
-      "skills": [
-        "AI Literacy"
-      ]
-    },
-    {
-      "source_id": "fa2b78a8be33e92e",
-      "organization": "Bing",
-      "title": "As AI Reshapes Entry-Level Work, Handy and Empressa Expand Career Opportunities for At-Promise Young Adults",
-      "url": "https://www.dispatch.com/press-release/story/275595/as-ai-reshapes-entry-level-work-handy-and-empressa-expand-career-opportunities-for-at-promise-young-adults/",
-      "publication_date": "2026-12-07",
-      "source_tier": 4,
-      "skills": [
-        "Collaboration"
-      ]
-    },
-    {
       "source_id": "a10d71013abba3bc",
       "organization": "Bing",
       "title": "Blind spots in human-AI teamwork pose serious risks, warns Talogy's Chief Scientist",
@@ -1060,17 +1012,6 @@
       ]
     },
     {
-      "source_id": "f61156b731afc64c",
-      "organization": "Bing",
-      "title": "Driving AI Transformation Through Responsibility, Ethics, and Governance",
-      "url": "https://hbr.org/sponsored/2026/10/driving-ai-transformation-through-responsibility-ethics-and-governance",
-      "publication_date": "2026-10-12",
-      "source_tier": 4,
-      "skills": [
-        "Decision-Making"
-      ]
-    },
-    {
       "source_id": "10a5be60aa9152e7",
       "organization": "Bing",
       "title": "Employers Rank AI Skills Last For Graduates. But Don\u2019t Be Fooled.",
@@ -1079,6 +1020,19 @@
       "source_tier": 4,
       "skills": [
         "AI Literacy"
+      ]
+    },
+    {
+      "source_id": "3de7d5c5b5e3473d",
+      "organization": "Bing",
+      "title": "From AI literacy to creative thinking: Top skills employers will value in 2027, according to WEF report",
+      "url": "https://www.moneycontrol.com/education/from-ai-literacy-to-creative-thinking-top-skills-employers-will-value-in-2027-according-to-wef-report-article-14099523.html",
+      "publication_date": "2026-12-08",
+      "source_tier": 4,
+      "skills": [
+        "AI Literacy",
+        "Adaptability",
+        "Analytical Thinking"
       ]
     },
     {
@@ -1096,7 +1050,7 @@
       "source_id": "3ac4c369309694bf",
       "organization": "Bing",
       "title": "Know AI, think creatively: What employers want from workers by 2032",
-      "url": "https://www.msn.com/en-in/money/general/know-ai-think-creatively-what-employers-want-from-workers-by-2032/ar-AA2iP1p6",
+      "url": "https://www.msn.com/en-in/technology/artificial-intelligence/know-ai-think-creatively-what-employers-want-from-workers-by-2032/ar-AA2iP1p6",
       "publication_date": "2026-12-03",
       "source_tier": 4,
       "skills": [
@@ -1127,6 +1081,17 @@
       ]
     },
     {
+      "source_id": "3909e4303f7eda20",
+      "organization": "Bing",
+      "title": "RecruitTech Summit urges skills-based hiring as AI changes workplace demands",
+      "url": "https://www.msn.com/en-xl/africa/nigeria/recruittech-summit-urges-skills-based-hiring-as-ai-changes-workplace-demands/ar-AA2i2kOy",
+      "publication_date": "2026-11-23",
+      "source_tier": 4,
+      "skills": [
+        "Adaptability"
+      ]
+    },
+    {
       "source_id": "74af4c29cbea93d6",
       "organization": "Bing",
       "title": "The AI Training Crisis Is Becoming A Leadership Failure",
@@ -1135,17 +1100,6 @@
       "source_tier": 4,
       "skills": [
         "Leadership"
-      ]
-    },
-    {
-      "source_id": "bdca2e2507b6fa58",
-      "organization": "Bing",
-      "title": "UAE jobs: AI literacy to dominate skills by 2032 as employers plan bigger workforces, says WEF",
-      "url": "https://www.msn.com/en-ae/news/other/uae-jobs-ai-literacy-to-dominate-skills-by-2032-as-employers-plan-bigger-workforces-says-wef/ar-AA2iXqGT",
-      "publication_date": "2026-12-06",
-      "source_tier": 4,
-      "skills": [
-        "AI Literacy"
       ]
     },
     {
@@ -1158,6 +1112,17 @@
       "skills": [
         "Collaboration",
         "Teamwork"
+      ]
+    },
+    {
+      "source_id": "98ac8399219bfe8d",
+      "organization": "Bing",
+      "title": "World Economic Forum Report Names AI Literacy Top Core Job Skill",
+      "url": "https://www.msn.com/en-in/news/other/world-economic-forum-report-names-ai-literacy-top-core-job-skill/ar-AA2iPaQa",
+      "publication_date": "2026-12-04",
+      "source_tier": 4,
+      "skills": [
+        "AI Literacy"
       ]
     }
   ]
