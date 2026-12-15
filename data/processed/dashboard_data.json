@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-14T04:31:43.567358",
+  "generated_at": "2026-12-15T11:04:19.697215",
   "total_skills": 31,
-  "emerging_skills": 5,
-  "increasing_skills": 8,
-  "declining_skills": 3,
-  "new_evidence_items": 59,
-  "sources_analyzed": 99,
+  "emerging_skills": 6,
+  "increasing_skills": 10,
+  "declining_skills": 4,
+  "new_evidence_items": 74,
+  "sources_analyzed": 108,
   "industries_tracked": 8,
   "countries_tracked": 3,
   "trends": [
@@ -15,13 +15,45 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 14.705882352941178,
+      "skill_share": 18.75,
       "share_change": null,
-      "emerging_score": 0.6949,
+      "emerging_score": 0.7159,
       "confidence": "medium",
       "evidence_type": "calculated",
-      "source_count": 4,
+      "source_count": 7,
       "sources": [
+        {
+          "source_id": "5391855478227422",
+          "organization": "IEEE Spectrum AI",
+          "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+          "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+          "publication_date": "2026-12-15",
+          "source_tier": 2
+        },
+        {
+          "source_id": "8ba987b6fda2748e",
+          "organization": "arXiv CS.AI",
+          "title": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
+          "url": "https://arxiv.org/abs/2612.19157",
+          "publication_date": "2026-12-15",
+          "source_tier": 2
+        },
+        {
+          "source_id": "4bcde18da601845c",
+          "organization": "arXiv CS.AI",
+          "title": "ReCast: Error-Compensating Weight Shaping for Ultra-Low-Bit Quantization",
+          "url": "https://arxiv.org/abs/2612.19368",
+          "publication_date": "2026-12-15",
+          "source_tier": 2
+        },
+        {
+          "source_id": "702f2eadbaddbc1a",
+          "organization": "arXiv CS.AI",
+          "title": "When Do Redundancy Diagnostics for Frozen Representations Agree? A Preregistered, Cross-Domain Evaluation and a Shared Failure Mode",
+          "url": "https://arxiv.org/abs/2612.19407",
+          "publication_date": "2026-12-15",
+          "source_tier": 2
+        },
         {
           "source_id": "b633ed930eb3b6af",
           "organization": "IEEE Spectrum AI",
@@ -45,13 +77,76 @@
           "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
           "publication_date": "2026-12-11",
           "source_tier": 3
+        }
+      ]
+    },
+    {
+      "skill_id": "collaboration",
+      "skill_name": "Collaboration",
+      "yoy_growth": null,
+      "mom_growth": null,
+      "rolling_12m_change": null,
+      "skill_share": 21.25,
+      "share_change": null,
+      "emerging_score": 0.7082,
+      "confidence": "medium",
+      "evidence_type": "calculated",
+      "source_count": 7,
+      "sources": [
+        {
+          "source_id": "5391855478227422",
+          "organization": "IEEE Spectrum AI",
+          "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+          "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+          "publication_date": "2026-12-15",
+          "source_tier": 2
         },
         {
-          "source_id": "db5a82c6bbbe4d64",
+          "source_id": "dc1850d3c8db2908",
+          "organization": "arXiv CS.AI",
+          "title": "ExTENDS: Empowering Domain Experts to Build Personalized AI Proxies for Asynchronous Patient Care",
+          "url": "https://arxiv.org/abs/2612.19399",
+          "publication_date": "2026-12-15",
+          "source_tier": 2
+        },
+        {
+          "source_id": "e62d867823c83e33",
+          "organization": "IEEE Spectrum AI",
+          "title": "New Data Center Demos an Energy-Saving Mode",
+          "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+          "publication_date": "2026-12-09",
+          "source_tier": 2
+        },
+        {
+          "source_id": "7f87a6cc2629d3b3",
+          "organization": "IEEE Spectrum AI",
+          "title": "Meet Shepherd, the Meta-Agent Keeping Rogue AI in Check",
+          "url": "https://spectrum.ieee.org/ai-agent-manager",
+          "publication_date": "2026-11-19",
+          "source_tier": 2
+        },
+        {
+          "source_id": "e414906e589fbb6b",
+          "organization": "IEEE Spectrum AI",
+          "title": "Will AI Coding Eat Video Game Engines?",
+          "url": "https://spectrum.ieee.org/epic-games-unreal-engine-ai",
+          "publication_date": "2026-11-18",
+          "source_tier": 2
+        },
+        {
+          "source_id": "b963043e10f90f2d",
+          "organization": "IEEE Spectrum AI",
+          "title": "IEEE Celebrates 10 Years of Incorporating Ethics Into AI Systems",
+          "url": "https://spectrum.ieee.org/ieee-ethics-ai-systems",
+          "publication_date": "2026-11-17",
+          "source_tier": 2
+        },
+        {
+          "source_id": "688f357ed2a1039c",
           "organization": "Bing",
-          "title": "Vanessa Riley Presents Nursing Global Workforce Readiness, and AI Accountability at Stanford\u2019s AI+HEALTH 2026 Conference",
-          "url": "https://www.freep.com/press-release/story/281808/vanessa-riley-presents-nursing-global-workforce-readiness-and-ai-accountability-at-stanfords-aihealth-2026-conference/",
-          "publication_date": "2026-12-10",
+          "title": "Will AI destroy teamwork?",
+          "url": "https://www.fastcompany.com/91520066/will-ai-destroy-teamwork",
+          "publication_date": "2026-05-06",
           "source_tier": 4
         }
       ]
@@ -62,9 +157,9 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 14.705882352941178,
+      "skill_share": 12.5,
       "share_change": null,
-      "emerging_score": 0.6924,
+      "emerging_score": 0.6923,
       "confidence": "medium",
       "evidence_type": "calculated",
       "source_count": 5,
@@ -112,80 +207,25 @@
       ]
     },
     {
-      "skill_id": "collaboration",
-      "skill_name": "Collaboration",
-      "yoy_growth": null,
-      "mom_growth": null,
-      "rolling_12m_change": null,
-      "skill_share": 17.647058823529413,
-      "share_change": null,
-      "emerging_score": 0.6688,
-      "confidence": "medium",
-      "evidence_type": "calculated",
-      "source_count": 5,
-      "sources": [
-        {
-          "source_id": "e62d867823c83e33",
-          "organization": "IEEE Spectrum AI",
-          "title": "New Data Center Demos an Energy-Saving Mode",
-          "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
-          "publication_date": "2026-12-09",
-          "source_tier": 2
-        },
-        {
-          "source_id": "7f87a6cc2629d3b3",
-          "organization": "IEEE Spectrum AI",
-          "title": "Meet Shepherd, the Meta-Agent Keeping Rogue AI in Check",
-          "url": "https://spectrum.ieee.org/ai-agent-manager",
-          "publication_date": "2026-11-19",
-          "source_tier": 2
-        },
-        {
-          "source_id": "e414906e589fbb6b",
-          "organization": "IEEE Spectrum AI",
-          "title": "Will AI Coding Eat Video Game Engines?",
-          "url": "https://spectrum.ieee.org/epic-games-unreal-engine-ai",
-          "publication_date": "2026-11-18",
-          "source_tier": 2
-        },
-        {
-          "source_id": "b963043e10f90f2d",
-          "organization": "IEEE Spectrum AI",
-          "title": "IEEE Celebrates 10 Years of Incorporating Ethics Into AI Systems",
-          "url": "https://spectrum.ieee.org/ieee-ethics-ai-systems",
-          "publication_date": "2026-11-17",
-          "source_tier": 2
-        },
-        {
-          "source_id": "688f357ed2a1039c",
-          "organization": "Bing",
-          "title": "Will AI destroy teamwork?",
-          "url": "https://www.fastcompany.com/91520066/will-ai-destroy-teamwork",
-          "publication_date": "2026-05-06",
-          "source_tier": 4
-        }
-      ]
-    },
-    {
       "skill_id": "communication",
       "skill_name": "Communication",
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 10.294117647058822,
+      "skill_share": 7.5,
       "share_change": null,
-      "emerging_score": 0.6329,
+      "emerging_score": 0.5964,
       "confidence": "medium",
       "evidence_type": "calculated",
-      "source_count": 5,
+      "source_count": 4,
       "sources": [
         {
-          "source_id": "7d321100ff62c45c",
-          "organization": "World Bank",
-          "title": "World Bank Open Data \u2014 services_employment_share (SL.SRV.EMPL.ZS)",
-          "url": "https://data.worldbank.org/indicator/SL.SRV.EMPL.ZS",
-          "publication_date": "2025-12-01",
-          "source_tier": 1
+          "source_id": "dc1850d3c8db2908",
+          "organization": "arXiv CS.AI",
+          "title": "ExTENDS: Empowering Domain Experts to Build Personalized AI Proxies for Asynchronous Patient Care",
+          "url": "https://arxiv.org/abs/2612.19399",
+          "publication_date": "2026-12-15",
+          "source_tier": 2
         },
         {
           "source_id": "c09e5904e460f515",
@@ -204,14 +244,6 @@
           "source_tier": 2
         },
         {
-          "source_id": "0722e85a4b6928b3",
-          "organization": "IEEE Spectrum AI",
-          "title": "AI Is Giving Optical Computing Another Shot",
-          "url": "https://spectrum.ieee.org/optical-computing-ai",
-          "publication_date": "2026-11-17",
-          "source_tier": 2
-        },
-        {
           "source_id": "966f3c71d82475fd",
           "organization": "Bing",
           "title": "Recentering Human Skills in the AI Era: Employers Seek Critical Thinkers",
@@ -227,9 +259,9 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 5.88235294117647,
+      "skill_share": 5.0,
       "share_change": null,
-      "emerging_score": 0.5157,
+      "emerging_score": 0.5156,
       "confidence": "high",
       "evidence_type": "calculated",
       "source_count": 2,
@@ -258,12 +290,12 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 7.352941176470589,
+      "skill_share": 7.5,
       "share_change": null,
-      "emerging_score": 0.4982,
+      "emerging_score": 0.5056,
       "confidence": "low",
       "evidence_type": "calculated",
-      "source_count": 5,
+      "source_count": 6,
       "sources": [
         {
           "source_id": "6c586e62b7b41bb6",
@@ -290,6 +322,14 @@
           "source_tier": 4
         },
         {
+          "source_id": "bdca2e2507b6fa58",
+          "organization": "Bing",
+          "title": "UAE jobs: AI literacy to dominate skills by 2032 as employers plan bigger workforces, says WEF",
+          "url": "https://www.msn.com/en-ae/money/news/uae-jobs-ai-literacy-to-dominate-skills-by-2032-as-employers-plan-bigger-workforces-says-wef/ar-AA2iXqGT",
+          "publication_date": "2026-12-06",
+          "source_tier": 4
+        },
+        {
           "source_id": "98ac8399219bfe8d",
           "organization": "Bing",
           "title": "World Economic Forum Report Names AI Literacy Top Core Job Skill",
@@ -313,19 +353,19 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 4.411764705882353,
+      "skill_share": 3.75,
       "share_change": null,
-      "emerging_score": 0.4241,
+      "emerging_score": 0.4281,
       "confidence": "high",
       "evidence_type": "calculated",
       "source_count": 1,
       "sources": [
         {
-          "source_id": "360a5cf008ebe7bc",
+          "source_id": "5391855478227422",
           "organization": "IEEE Spectrum AI",
-          "title": "AI Companies Develop Decision Models to Avoid Hallucinations",
-          "url": "https://spectrum.ieee.org/typesafe-ai-hallucination-decision-models",
-          "publication_date": "2026-11-16",
+          "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+          "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+          "publication_date": "2026-12-15",
           "source_tier": 2
         }
       ]
@@ -336,9 +376,9 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 4.411764705882353,
+      "skill_share": 3.75,
       "share_change": null,
-      "emerging_score": 0.3893,
+      "emerging_score": 0.3891,
       "confidence": "low",
       "evidence_type": "calculated",
       "source_count": 3,
@@ -370,14 +410,60 @@
       ]
     },
     {
+      "skill_id": "ai_collaboration",
+      "skill_name": "AI Collaboration",
+      "yoy_growth": null,
+      "mom_growth": null,
+      "rolling_12m_change": null,
+      "skill_share": 2.5,
+      "share_change": null,
+      "emerging_score": 0.3406,
+      "confidence": "medium",
+      "evidence_type": "calculated",
+      "source_count": 1,
+      "sources": [
+        {
+          "source_id": "dc1850d3c8db2908",
+          "organization": "arXiv CS.AI",
+          "title": "ExTENDS: Empowering Domain Experts to Build Personalized AI Proxies for Asynchronous Patient Care",
+          "url": "https://arxiv.org/abs/2612.19399",
+          "publication_date": "2026-12-15",
+          "source_tier": 2
+        }
+      ]
+    },
+    {
+      "skill_id": "human_ai_collaboration",
+      "skill_name": "Human-AI Collaboration",
+      "yoy_growth": null,
+      "mom_growth": null,
+      "rolling_12m_change": null,
+      "skill_share": 2.5,
+      "share_change": null,
+      "emerging_score": 0.3406,
+      "confidence": "medium",
+      "evidence_type": "calculated",
+      "source_count": 1,
+      "sources": [
+        {
+          "source_id": "dc1850d3c8db2908",
+          "organization": "arXiv CS.AI",
+          "title": "ExTENDS: Empowering Domain Experts to Build Personalized AI Proxies for Asynchronous Patient Care",
+          "url": "https://arxiv.org/abs/2612.19399",
+          "publication_date": "2026-12-15",
+          "source_tier": 2
+        }
+      ]
+    },
+    {
       "skill_id": "critical_thinking",
       "skill_name": "Critical Thinking",
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 2.941176470588235,
+      "skill_share": 2.5,
       "share_change": null,
-      "emerging_score": 0.2757,
+      "emerging_score": 0.2756,
       "confidence": "low",
       "evidence_type": "calculated",
       "source_count": 2,
@@ -406,9 +492,9 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 2.941176470588235,
+      "skill_share": 2.5,
       "share_change": null,
-      "emerging_score": 0.2124,
+      "emerging_score": 0.2123,
       "confidence": "medium",
       "evidence_type": "calculated",
       "source_count": 4,
@@ -453,9 +539,9 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 1.4705882352941175,
+      "skill_share": 1.25,
       "share_change": null,
-      "emerging_score": 0.1682,
+      "emerging_score": 0.1681,
       "confidence": "low",
       "evidence_type": "calculated",
       "source_count": 2,
@@ -477,6 +563,29 @@
           "source_tier": 4
         }
       ]
+    },
+    {
+      "skill_id": "resilience",
+      "skill_name": "Resilience",
+      "yoy_growth": null,
+      "mom_growth": null,
+      "rolling_12m_change": null,
+      "skill_share": 1.25,
+      "share_change": null,
+      "emerging_score": 0.1681,
+      "confidence": "low",
+      "evidence_type": "calculated",
+      "source_count": 1,
+      "sources": [
+        {
+          "source_id": "3ac4c369309694bf",
+          "organization": "Bing",
+          "title": "Know AI, think creatively: What employers want from workers by 2032",
+          "url": "https://www.msn.com/en-in/news/other/know-ai-think-creatively-what-employers-want-from-workers-by-2032/ar-AA2iP1p6",
+          "publication_date": "2026-12-03",
+          "source_tier": 4
+        }
+      ]
     }
   ],
   "monthly_data": [
@@ -485,7 +594,16 @@
       "series": [
         {
           "month": "2026-12",
-          "demand_index": 5.0
+          "demand_index": 6.0
+        }
+      ]
+    },
+    {
+      "skill": "AI Collaboration",
+      "series": [
+        {
+          "month": "2026-12",
+          "demand_index": 2.0
         }
       ]
     },
@@ -511,12 +629,8 @@
       "skill": "Communication",
       "series": [
         {
-          "month": "2026-11",
-          "demand_index": 3.0
-        },
-        {
           "month": "2026-12",
-          "demand_index": 4.0
+          "demand_index": 6.0
         }
       ]
     },
@@ -529,7 +643,7 @@
         },
         {
           "month": "2026-12",
-          "demand_index": 8.0
+          "demand_index": 13.0
         }
       ]
     },
@@ -549,6 +663,15 @@
           "month": "2026-11",
           "demand_index": 159209.0
         },
+        {
+          "month": "2026-12",
+          "demand_index": 1.0
+        }
+      ]
+    },
+    {
+      "skill": "Resilience",
+      "series": [
         {
           "month": "2026-12",
           "demand_index": 1.0
@@ -598,7 +721,7 @@
         },
         {
           "month": "2026-12",
-          "demand_index": 4.0
+          "demand_index": 9.0
         }
       ]
     },
@@ -606,8 +729,17 @@
       "skill": "Decision-Making",
       "series": [
         {
-          "month": "2026-11",
+          "month": "2026-12",
           "demand_index": 3.0
+        }
+      ]
+    },
+    {
+      "skill": "Human-AI Collaboration",
+      "series": [
+        {
+          "month": "2026-12",
+          "demand_index": 2.0
         }
       ]
     }
@@ -615,50 +747,50 @@
   "industry_comparison": [
     {
       "industry": "general",
-      "count": 22,
-      "percentage": 32.4
+      "count": 21,
+      "percentage": 26.2
     },
     {
       "industry": "education",
-      "count": 16,
-      "percentage": 23.5
+      "count": 20,
+      "percentage": 25.0
     },
     {
       "industry": "technology",
-      "count": 13,
-      "percentage": 19.1
+      "count": 18,
+      "percentage": 22.5
     },
     {
       "industry": "government",
       "count": 8,
-      "percentage": 11.8
+      "percentage": 10.0
     },
     {
       "industry": "manufacturing",
-      "count": 3,
-      "percentage": 4.4
-    },
-    {
-      "industry": "finance",
-      "count": 3,
-      "percentage": 4.4
+      "count": 5,
+      "percentage": 6.2
     },
     {
       "industry": "healthcare",
+      "count": 5,
+      "percentage": 6.2
+    },
+    {
+      "industry": "finance",
       "count": 2,
-      "percentage": 2.9
+      "percentage": 2.5
     },
     {
       "industry": "retail",
       "count": 1,
-      "percentage": 1.5
+      "percentage": 1.2
     }
   ],
   "new_skills_detected": [],
   "evidence_confidence": {
     "high": 2,
-    "medium": 5,
-    "low": 24
+    "medium": 7,
+    "low": 22
   },
   "sources": [
     {
@@ -717,17 +849,6 @@
       ]
     },
     {
-      "source_id": "9303d612853f978f",
-      "organization": "World Bank",
-      "title": "World Bank Open Data \u2014 mobile_subscriptions (IT.CEL.SETS.P2)",
-      "url": "https://data.worldbank.org/indicator/IT.CEL.SETS.P2",
-      "publication_date": "2025-12-01",
-      "source_tier": 1,
-      "skills": [
-        "Digital Literacy"
-      ]
-    },
-    {
       "source_id": "c560179944135ecb",
       "organization": "World Bank",
       "title": "World Bank Open Data \u2014 research_output (IP.JRN.ARTC.SC)",
@@ -739,17 +860,6 @@
       ]
     },
     {
-      "source_id": "7d321100ff62c45c",
-      "organization": "World Bank",
-      "title": "World Bank Open Data \u2014 services_employment_share (SL.SRV.EMPL.ZS)",
-      "url": "https://data.worldbank.org/indicator/SL.SRV.EMPL.ZS",
-      "publication_date": "2025-12-01",
-      "source_tier": 1,
-      "skills": [
-        "Communication"
-      ]
-    },
-    {
       "source_id": "185972c0b1cb5cbb",
       "organization": "World Bank",
       "title": "World Bank Open Data \u2014 tertiary_enrollment_rate (SE.TER.ENRR)",
@@ -758,39 +868,6 @@
       "source_tier": 1,
       "skills": [
         "Learning Agility"
-      ]
-    },
-    {
-      "source_id": "78a961e368730149",
-      "organization": "World Bank",
-      "title": "World Bank Open Data \u2014 unemployment_rate (SL.UEM.TOTL.ZS)",
-      "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
-      "publication_date": "2025-12-01",
-      "source_tier": 1,
-      "skills": [
-        "Resilience"
-      ]
-    },
-    {
-      "source_id": "360a5cf008ebe7bc",
-      "organization": "IEEE Spectrum AI",
-      "title": "AI Companies Develop Decision Models to Avoid Hallucinations",
-      "url": "https://spectrum.ieee.org/typesafe-ai-hallucination-decision-models",
-      "publication_date": "2026-11-16",
-      "source_tier": 2,
-      "skills": [
-        "Decision-Making"
-      ]
-    },
-    {
-      "source_id": "0722e85a4b6928b3",
-      "organization": "IEEE Spectrum AI",
-      "title": "AI Is Giving Optical Computing Another Shot",
-      "url": "https://spectrum.ieee.org/optical-computing-ai",
-      "publication_date": "2026-11-17",
-      "source_tier": 2,
-      "skills": [
-        "Communication"
       ]
     },
     {
@@ -834,6 +911,33 @@
       "publication_date": "2026-12-07",
       "source_tier": 2,
       "skills": [
+        "Presentation"
+      ]
+    },
+    {
+      "source_id": "dc1850d3c8db2908",
+      "organization": "arXiv CS.AI",
+      "title": "ExTENDS: Empowering Domain Experts to Build Personalized AI Proxies for Asynchronous Patient Care",
+      "url": "https://arxiv.org/abs/2612.19399",
+      "publication_date": "2026-12-15",
+      "source_tier": 2,
+      "skills": [
+        "AI Collaboration",
+        "Collaboration",
+        "Communication",
+        "Human-AI Collaboration"
+      ]
+    },
+    {
+      "source_id": "5391855478227422",
+      "organization": "IEEE Spectrum AI",
+      "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+      "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+      "publication_date": "2026-12-15",
+      "source_tier": 2,
+      "skills": [
+        "Collaboration",
+        "Decision-Making",
         "Presentation"
       ]
     },
@@ -883,6 +987,28 @@
       ]
     },
     {
+      "source_id": "8ba987b6fda2748e",
+      "organization": "arXiv CS.AI",
+      "title": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
+      "url": "https://arxiv.org/abs/2612.19157",
+      "publication_date": "2026-12-15",
+      "source_tier": 2,
+      "skills": [
+        "Presentation"
+      ]
+    },
+    {
+      "source_id": "4bcde18da601845c",
+      "organization": "arXiv CS.AI",
+      "title": "ReCast: Error-Compensating Weight Shaping for Ultra-Low-Bit Quantization",
+      "url": "https://arxiv.org/abs/2612.19368",
+      "publication_date": "2026-12-15",
+      "source_tier": 2,
+      "skills": [
+        "Presentation"
+      ]
+    },
+    {
       "source_id": "cfb0060db23c5101",
       "organization": "IEEE Spectrum AI",
       "title": "The Proof That Shook Mathematics",
@@ -891,6 +1017,17 @@
       "source_tier": 2,
       "skills": [
         "Creativity"
+      ]
+    },
+    {
+      "source_id": "702f2eadbaddbc1a",
+      "organization": "arXiv CS.AI",
+      "title": "When Do Redundancy Diagnostics for Frozen Representations Agree? A Preregistered, Cross-Domain Evaluation and a Shared Failure Mode",
+      "url": "https://arxiv.org/abs/2612.19407",
+      "publication_date": "2026-12-15",
+      "source_tier": 2,
+      "skills": [
+        "Presentation"
       ]
     },
     {
@@ -996,6 +1133,17 @@
       ]
     },
     {
+      "source_id": "3ac4c369309694bf",
+      "organization": "Bing",
+      "title": "Know AI, think creatively: What employers want from workers by 2032",
+      "url": "https://www.msn.com/en-in/news/other/know-ai-think-creatively-what-employers-want-from-workers-by-2032/ar-AA2iP1p6",
+      "publication_date": "2026-12-03",
+      "source_tier": 4,
+      "skills": [
+        "Resilience"
+      ]
+    },
+    {
       "source_id": "6c586e62b7b41bb6",
       "organization": "Bing",
       "title": "Microsoft introduces AI literacy tools to boost student critical thinking",
@@ -1031,14 +1179,14 @@
       ]
     },
     {
-      "source_id": "db5a82c6bbbe4d64",
+      "source_id": "bdca2e2507b6fa58",
       "organization": "Bing",
-      "title": "Vanessa Riley Presents Nursing Global Workforce Readiness, and AI Accountability at Stanford\u2019s AI+HEALTH 2026 Conference",
-      "url": "https://www.freep.com/press-release/story/281808/vanessa-riley-presents-nursing-global-workforce-readiness-and-ai-accountability-at-stanfords-aihealth-2026-conference/",
-      "publication_date": "2026-12-10",
+      "title": "UAE jobs: AI literacy to dominate skills by 2032 as employers plan bigger workforces, says WEF",
+      "url": "https://www.msn.com/en-ae/money/news/uae-jobs-ai-literacy-to-dominate-skills-by-2032-as-employers-plan-bigger-workforces-says-wef/ar-AA2iXqGT",
+      "publication_date": "2026-12-06",
       "source_tier": 4,
       "skills": [
-        "Presentation"
+        "AI Literacy"
       ]
     },
     {
