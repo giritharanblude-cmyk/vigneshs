@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-18T18:29:51.865628",
+  "generated_at": "2026-12-19T17:48:45.366331",
   "total_skills": 31,
   "emerging_skills": 5,
   "increasing_skills": 8,
   "declining_skills": 3,
-  "new_evidence_items": 52,
-  "sources_analyzed": 112,
+  "new_evidence_items": 53,
+  "sources_analyzed": 99,
   "industries_tracked": 8,
   "countries_tracked": 2,
   "trends": [
@@ -15,9 +15,9 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 23.076923076923077,
+      "skill_share": 19.35483870967742,
       "share_change": null,
-      "emerging_score": 0.6924,
+      "emerging_score": 0.6923,
       "confidence": "medium",
       "evidence_type": "calculated",
       "source_count": 4,
@@ -62,9 +62,9 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 13.461538461538462,
+      "skill_share": 11.29032258064516,
       "share_change": null,
-      "emerging_score": 0.6676,
+      "emerging_score": 0.6674,
       "confidence": "medium",
       "evidence_type": "calculated",
       "source_count": 4,
@@ -109,9 +109,9 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 21.153846153846153,
+      "skill_share": 17.741935483870968,
       "share_change": null,
-      "emerging_score": 0.6616,
+      "emerging_score": 0.6615,
       "confidence": "medium",
       "evidence_type": "calculated",
       "source_count": 4,
@@ -156,13 +156,21 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 7.6923076923076925,
+      "skill_share": 6.451612903225806,
       "share_change": null,
-      "emerging_score": 0.5289,
+      "emerging_score": 0.5288,
       "confidence": "medium",
       "evidence_type": "calculated",
-      "source_count": 3,
+      "source_count": 4,
       "sources": [
+        {
+          "source_id": "7d321100ff62c45c",
+          "organization": "World Bank",
+          "title": "World Bank Open Data \u2014 services_employment_share (SL.SRV.EMPL.ZS)",
+          "url": "https://data.worldbank.org/indicator/SL.SRV.EMPL.ZS",
+          "publication_date": "2025-12-01",
+          "source_tier": 1
+        },
         {
           "source_id": "e4a4fe2c007b585b",
           "organization": "IEEE Spectrum AI",
@@ -195,9 +203,9 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 7.6923076923076925,
+      "skill_share": 6.451612903225806,
       "share_change": null,
-      "emerging_score": 0.5152,
+      "emerging_score": 0.515,
       "confidence": "high",
       "evidence_type": "calculated",
       "source_count": 2,
@@ -226,9 +234,9 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 5.769230769230769,
+      "skill_share": 4.838709677419355,
       "share_change": null,
-      "emerging_score": 0.4277,
+      "emerging_score": 0.4275,
       "confidence": "high",
       "evidence_type": "calculated",
       "source_count": 1,
@@ -244,61 +252,14 @@
       ]
     },
     {
-      "skill_id": "ai_literacy",
-      "skill_name": "AI Literacy",
-      "yoy_growth": null,
-      "mom_growth": null,
-      "rolling_12m_change": null,
-      "skill_share": 7.6923076923076925,
-      "share_change": null,
-      "emerging_score": 0.3902,
-      "confidence": "low",
-      "evidence_type": "calculated",
-      "source_count": 4,
-      "sources": [
-        {
-          "source_id": "3de7d5c5b5e3473d",
-          "organization": "Bing",
-          "title": "From AI literacy to creative thinking: Top skills employers will value in 2027, according to WEF report",
-          "url": "https://www.moneycontrol.com/education/from-ai-literacy-to-creative-thinking-top-skills-employers-will-value-in-2027-according-to-wef-report-article-14099523.html",
-          "publication_date": "2026-12-08",
-          "source_tier": 4
-        },
-        {
-          "source_id": "10a5be60aa9152e7",
-          "organization": "Bing",
-          "title": "Employers Rank AI Skills Last For Graduates. But Don\u2019t Be Fooled.",
-          "url": "https://www.forbes.com/sites/danfitzpatrick/2026/12/07/employers-rank-ai-skills-last-for-graduates-but-dont-be-fooled/",
-          "publication_date": "2026-12-07",
-          "source_tier": 4
-        },
-        {
-          "source_id": "bdca2e2507b6fa58",
-          "organization": "Bing",
-          "title": "UAE jobs: AI literacy to dominate skills by 2032 as employers plan bigger workforces, says WEF",
-          "url": "https://www.msn.com/en-ae/money/news/uae-jobs-ai-literacy-to-dominate-skills-by-2032-as-employers-plan-bigger-workforces-says-wef/ar-AA2iXqGT",
-          "publication_date": "2026-12-06",
-          "source_tier": 4
-        },
-        {
-          "source_id": "3022c9d43cc0d510",
-          "organization": "Bing",
-          "title": "AI literacy emerges as top workplace skill, 82% of employers expect demand to rise by 2032: WEF",
-          "url": "https://www.livemint.com/technology/ai-literacy-emerges-as-top-workplace-skill-82-of-employers-expect-demand-to-rise-by-2032-wef-11796350795717.html",
-          "publication_date": "2026-12-03",
-          "source_tier": 4
-        }
-      ]
-    },
-    {
       "skill_id": "teamwork",
       "skill_name": "Teamwork",
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 5.769230769230769,
+      "skill_share": 4.838709677419355,
       "share_change": null,
-      "emerging_score": 0.3887,
+      "emerging_score": 0.3886,
       "confidence": "low",
       "evidence_type": "calculated",
       "source_count": 3,
@@ -330,17 +291,56 @@
       ]
     },
     {
+      "skill_id": "ai_literacy",
+      "skill_name": "AI Literacy",
+      "yoy_growth": null,
+      "mom_growth": null,
+      "rolling_12m_change": null,
+      "skill_share": 4.838709677419355,
+      "share_change": null,
+      "emerging_score": 0.3325,
+      "confidence": "low",
+      "evidence_type": "calculated",
+      "source_count": 3,
+      "sources": [
+        {
+          "source_id": "3de7d5c5b5e3473d",
+          "organization": "Bing",
+          "title": "From AI literacy to creative thinking: Top skills employers will value in 2027, according to WEF report",
+          "url": "https://www.moneycontrol.com/education/from-ai-literacy-to-creative-thinking-top-skills-employers-will-value-in-2027-according-to-wef-report-article-14099523.html",
+          "publication_date": "2026-12-08",
+          "source_tier": 4
+        },
+        {
+          "source_id": "10a5be60aa9152e7",
+          "organization": "Bing",
+          "title": "Employers Rank AI Skills Last For Graduates. But Don\u2019t Be Fooled.",
+          "url": "https://www.forbes.com/sites/danfitzpatrick/2026/12/07/employers-rank-ai-skills-last-for-graduates-but-dont-be-fooled/",
+          "publication_date": "2026-12-07",
+          "source_tier": 4
+        },
+        {
+          "source_id": "3022c9d43cc0d510",
+          "organization": "Bing",
+          "title": "AI literacy emerges as top workplace skill, 82% of employers expect demand to rise by 2032: WEF",
+          "url": "https://www.livemint.com/technology/ai-literacy-emerges-as-top-workplace-skill-82-of-employers-expect-demand-to-rise-by-2032-wef-11796350795717.html",
+          "publication_date": "2026-12-03",
+          "source_tier": 4
+        }
+      ]
+    },
+    {
       "skill_id": "adaptability",
       "skill_name": "Adaptability",
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 3.8461538461538463,
+      "skill_share": 4.838709677419355,
       "share_change": null,
-      "emerging_score": 0.2119,
+      "emerging_score": 0.2923,
       "confidence": "medium",
       "evidence_type": "calculated",
-      "source_count": 2,
+      "source_count": 5,
       "sources": [
         {
           "source_id": "c18a7b729bc1a00c",
@@ -351,11 +351,35 @@
           "source_tier": 1
         },
         {
+          "source_id": "7220b394d96e71b9",
+          "organization": "World Bank",
+          "title": "World Bank Open Data \u2014 high_tech_exports (TX.VAL.TECH.MF.ZS)",
+          "url": "https://data.worldbank.org/indicator/TX.VAL.TECH.MF.ZS",
+          "publication_date": "2025-12-01",
+          "source_tier": 1
+        },
+        {
+          "source_id": "f6615c9f50d92d4b",
+          "organization": "World Bank",
+          "title": "World Bank Open Data \u2014 labor_force_participation (SL.TLF.CACT.ZS)",
+          "url": "https://data.worldbank.org/indicator/SL.TLF.CACT.ZS",
+          "publication_date": "2025-12-01",
+          "source_tier": 1
+        },
+        {
           "source_id": "3de7d5c5b5e3473d",
           "organization": "Bing",
           "title": "From AI literacy to creative thinking: Top skills employers will value in 2027, according to WEF report",
           "url": "https://www.moneycontrol.com/education/from-ai-literacy-to-creative-thinking-top-skills-employers-will-value-in-2027-according-to-wef-report-article-14099523.html",
           "publication_date": "2026-12-08",
+          "source_tier": 4
+        },
+        {
+          "source_id": "3909e4303f7eda20",
+          "organization": "Bing",
+          "title": "RecruitTech Summit urges skills-based hiring as AI changes workplace demands",
+          "url": "https://www.msn.com/en-xl/money/general/recruittech-summit-urges-skills-based-hiring-as-ai-changes-workplace-demands/ar-AA2i2kOy",
+          "publication_date": "2026-11-23",
           "source_tier": 4
         }
       ]
@@ -366,13 +390,21 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 1.9230769230769231,
+      "skill_share": 3.225806451612903,
       "share_change": null,
-      "emerging_score": 0.1677,
+      "emerging_score": 0.275,
       "confidence": "low",
       "evidence_type": "calculated",
-      "source_count": 1,
+      "source_count": 2,
       "sources": [
+        {
+          "source_id": "acf077b2d1300b60",
+          "organization": "Bing",
+          "title": "More Critical Thinking, Less Networking: How AI Reshaped Corporate Training Priorities in 2026",
+          "url": "https://finance.yahoo.com/technology/ai/articles/more-critical-thinking-less-networking-130000714.html",
+          "publication_date": "2026-12-17",
+          "source_tier": 4
+        },
         {
           "source_id": "966f3c71d82475fd",
           "organization": "Bing",
@@ -389,13 +421,21 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 1.9230769230769231,
+      "skill_share": 1.6129032258064515,
       "share_change": null,
-      "emerging_score": 0.1677,
+      "emerging_score": 0.1675,
       "confidence": "low",
       "evidence_type": "calculated",
-      "source_count": 1,
+      "source_count": 2,
       "sources": [
+        {
+          "source_id": "c560179944135ecb",
+          "organization": "World Bank",
+          "title": "World Bank Open Data \u2014 research_output (IP.JRN.ARTC.SC)",
+          "url": "https://data.worldbank.org/indicator/IP.JRN.ARTC.SC",
+          "publication_date": "2023-12-01",
+          "source_tier": 1
+        },
         {
           "source_id": "3de7d5c5b5e3473d",
           "organization": "Bing",
@@ -413,7 +453,7 @@
       "series": [
         {
           "month": "2026-12",
-          "demand_index": 4.0
+          "demand_index": 3.0
         }
       ]
     },
@@ -422,7 +462,7 @@
       "series": [
         {
           "month": "2026-12",
-          "demand_index": 1.0
+          "demand_index": 2.0
         }
       ]
     },
@@ -471,7 +511,7 @@
       "series": [
         {
           "month": "2026-11",
-          "demand_index": 159209.0
+          "demand_index": 159210.0
         },
         {
           "month": "2026-12",
@@ -539,43 +579,43 @@
   "industry_comparison": [
     {
       "industry": "general",
-      "count": 14,
-      "percentage": 26.9
+      "count": 22,
+      "percentage": 35.5
     },
     {
       "industry": "education",
-      "count": 13,
-      "percentage": 25.0
+      "count": 14,
+      "percentage": 22.6
     },
     {
       "industry": "technology",
-      "count": 10,
-      "percentage": 19.2
+      "count": 11,
+      "percentage": 17.7
     },
     {
       "industry": "government",
       "count": 6,
-      "percentage": 11.5
+      "percentage": 9.7
     },
     {
       "industry": "manufacturing",
       "count": 5,
-      "percentage": 9.6
+      "percentage": 8.1
     },
     {
       "industry": "finance",
       "count": 2,
-      "percentage": 3.8
+      "percentage": 3.2
     },
     {
       "industry": "retail",
       "count": 1,
-      "percentage": 1.9
+      "percentage": 1.6
     },
     {
       "industry": "healthcare",
       "count": 1,
-      "percentage": 1.9
+      "percentage": 1.6
     }
   ],
   "new_skills_detected": [],
@@ -594,6 +634,105 @@
       "source_tier": 1,
       "skills": [
         "Adaptability"
+      ]
+    },
+    {
+      "source_id": "7220b394d96e71b9",
+      "organization": "World Bank",
+      "title": "World Bank Open Data \u2014 high_tech_exports (TX.VAL.TECH.MF.ZS)",
+      "url": "https://data.worldbank.org/indicator/TX.VAL.TECH.MF.ZS",
+      "publication_date": "2025-12-01",
+      "source_tier": 1,
+      "skills": [
+        "Adaptability"
+      ]
+    },
+    {
+      "source_id": "9aabeb9fcbb13fb8",
+      "organization": "World Bank",
+      "title": "World Bank Open Data \u2014 internet_users (IT.NET.USER.ZS)",
+      "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS",
+      "publication_date": "2025-12-01",
+      "source_tier": 1,
+      "skills": [
+        "Digital Literacy"
+      ]
+    },
+    {
+      "source_id": "40119199f99cb3cf",
+      "organization": "World Bank",
+      "title": "World Bank Open Data \u2014 labor_force_advanced_education (SL.TLF.ADVN.ZS)",
+      "url": "https://data.worldbank.org/indicator/SL.TLF.ADVN.ZS",
+      "publication_date": "2024-12-01",
+      "source_tier": 1,
+      "skills": [
+        "Learning Agility"
+      ]
+    },
+    {
+      "source_id": "f6615c9f50d92d4b",
+      "organization": "World Bank",
+      "title": "World Bank Open Data \u2014 labor_force_participation (SL.TLF.CACT.ZS)",
+      "url": "https://data.worldbank.org/indicator/SL.TLF.CACT.ZS",
+      "publication_date": "2025-12-01",
+      "source_tier": 1,
+      "skills": [
+        "Adaptability"
+      ]
+    },
+    {
+      "source_id": "9303d612853f978f",
+      "organization": "World Bank",
+      "title": "World Bank Open Data \u2014 mobile_subscriptions (IT.CEL.SETS.P2)",
+      "url": "https://data.worldbank.org/indicator/IT.CEL.SETS.P2",
+      "publication_date": "2025-12-01",
+      "source_tier": 1,
+      "skills": [
+        "Digital Literacy"
+      ]
+    },
+    {
+      "source_id": "c560179944135ecb",
+      "organization": "World Bank",
+      "title": "World Bank Open Data \u2014 research_output (IP.JRN.ARTC.SC)",
+      "url": "https://data.worldbank.org/indicator/IP.JRN.ARTC.SC",
+      "publication_date": "2023-12-01",
+      "source_tier": 1,
+      "skills": [
+        "Analytical Thinking"
+      ]
+    },
+    {
+      "source_id": "7d321100ff62c45c",
+      "organization": "World Bank",
+      "title": "World Bank Open Data \u2014 services_employment_share (SL.SRV.EMPL.ZS)",
+      "url": "https://data.worldbank.org/indicator/SL.SRV.EMPL.ZS",
+      "publication_date": "2025-12-01",
+      "source_tier": 1,
+      "skills": [
+        "Communication"
+      ]
+    },
+    {
+      "source_id": "185972c0b1cb5cbb",
+      "organization": "World Bank",
+      "title": "World Bank Open Data \u2014 tertiary_enrollment_rate (SE.TER.ENRR)",
+      "url": "https://data.worldbank.org/indicator/SE.TER.ENRR",
+      "publication_date": "2025-12-01",
+      "source_tier": 1,
+      "skills": [
+        "Learning Agility"
+      ]
+    },
+    {
+      "source_id": "78a961e368730149",
+      "organization": "World Bank",
+      "title": "World Bank Open Data \u2014 unemployment_rate (SL.UEM.TOTL.ZS)",
+      "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
+      "publication_date": "2025-12-01",
+      "source_tier": 1,
+      "skills": [
+        "Resilience"
       ]
     },
     {
@@ -789,6 +928,17 @@
       ]
     },
     {
+      "source_id": "acf077b2d1300b60",
+      "organization": "Bing",
+      "title": "More Critical Thinking, Less Networking: How AI Reshaped Corporate Training Priorities in 2026",
+      "url": "https://finance.yahoo.com/technology/ai/articles/more-critical-thinking-less-networking-130000714.html",
+      "publication_date": "2026-12-17",
+      "source_tier": 4,
+      "skills": [
+        "Critical Thinking"
+      ]
+    },
+    {
       "source_id": "966f3c71d82475fd",
       "organization": "Bing",
       "title": "Recentering Human Skills in the AI Era: Employers Seek Critical Thinkers",
@@ -801,6 +951,17 @@
       ]
     },
     {
+      "source_id": "3909e4303f7eda20",
+      "organization": "Bing",
+      "title": "RecruitTech Summit urges skills-based hiring as AI changes workplace demands",
+      "url": "https://www.msn.com/en-xl/money/general/recruittech-summit-urges-skills-based-hiring-as-ai-changes-workplace-demands/ar-AA2i2kOy",
+      "publication_date": "2026-11-23",
+      "source_tier": 4,
+      "skills": [
+        "Adaptability"
+      ]
+    },
+    {
       "source_id": "74af4c29cbea93d6",
       "organization": "Bing",
       "title": "The AI Training Crisis Is Becoming A Leadership Failure",
@@ -809,17 +970,6 @@
       "source_tier": 4,
       "skills": [
         "Leadership"
-      ]
-    },
-    {
-      "source_id": "bdca2e2507b6fa58",
-      "organization": "Bing",
-      "title": "UAE jobs: AI literacy to dominate skills by 2032 as employers plan bigger workforces, says WEF",
-      "url": "https://www.msn.com/en-ae/money/news/uae-jobs-ai-literacy-to-dominate-skills-by-2032-as-employers-plan-bigger-workforces-says-wef/ar-AA2iXqGT",
-      "publication_date": "2026-12-06",
-      "source_tier": 4,
-      "skills": [
-        "AI Literacy"
       ]
     },
     {
