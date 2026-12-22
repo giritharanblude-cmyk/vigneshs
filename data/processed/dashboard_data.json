@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-21T21:49:26.085960",
+  "generated_at": "2026-12-22T19:59:30.634995",
   "total_skills": 31,
-  "emerging_skills": 5,
+  "emerging_skills": 6,
   "increasing_skills": 8,
   "declining_skills": 3,
-  "new_evidence_items": 48,
-  "sources_analyzed": 120,
+  "new_evidence_items": 50,
+  "sources_analyzed": 121,
   "industries_tracked": 8,
   "countries_tracked": 2,
   "trends": [
@@ -15,19 +15,27 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 22.807017543859647,
+      "skill_share": 20.33898305084746,
       "share_change": null,
-      "emerging_score": 0.6997,
+      "emerging_score": 0.6925,
       "confidence": "medium",
       "evidence_type": "calculated",
       "source_count": 5,
       "sources": [
         {
-          "source_id": "7ae39b5fe8c67aeb",
+          "source_id": "32f37b8b619a8412",
           "organization": "arXiv CS.AI",
-          "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
-          "url": "https://arxiv.org/abs/2612.29693",
-          "publication_date": "2026-12-21",
+          "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
+          "url": "https://arxiv.org/abs/2612.31455",
+          "publication_date": "2026-12-22",
+          "source_tier": 2
+        },
+        {
+          "source_id": "3a0f6ed75370fef7",
+          "organization": "arXiv CS.AI",
+          "title": "Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures",
+          "url": "https://arxiv.org/abs/2612.31537",
+          "publication_date": "2026-12-22",
           "source_tier": 2
         },
         {
@@ -47,14 +55,6 @@
           "source_tier": 2
         },
         {
-          "source_id": "f1d5cd7c2f5446f7",
-          "organization": "IEEE Spectrum AI",
-          "title": "Why Does Voice AI Still Struggle With Kenyans\u2019 Speech?",
-          "url": "https://spectrum.ieee.org/swahili-speech-recognition",
-          "publication_date": "2026-11-24",
-          "source_tier": 2
-        },
-        {
           "source_id": "69980d66f7982678",
           "organization": "Microsoft Work Lab",
           "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
@@ -70,9 +70,9 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 12.280701754385964,
+      "skill_share": 11.864406779661017,
       "share_change": null,
-      "emerging_score": 0.6672,
+      "emerging_score": 0.6676,
       "confidence": "medium",
       "evidence_type": "calculated",
       "source_count": 4,
@@ -102,43 +102,12 @@
           "source_tier": 4
         },
         {
-          "source_id": "74af4c29cbea93d6",
+          "source_id": "86990bcda6e668d9",
           "organization": "Bing",
-          "title": "The AI Training Crisis Is Becoming A Leadership Failure",
-          "url": "https://www.forbes.com/sites/michaeledmondson/2026/11/24/the-ai-training-crisis-is-becoming-a-leadership-failure/",
-          "publication_date": "2026-11-23",
+          "title": "How AI Is Redefining Human Skills And Leadership At Work",
+          "url": "https://www.forbes.com/sites/dianehamilton/2026/12/06/how-ai-is-redefining-human-skills-and-leadership-at-work/",
+          "publication_date": "2026-12-05",
           "source_tier": 4
-        }
-      ]
-    },
-    {
-      "skill_id": "collaboration",
-      "skill_name": "Collaboration",
-      "yoy_growth": null,
-      "mom_growth": null,
-      "rolling_12m_change": null,
-      "skill_share": 12.280701754385964,
-      "share_change": null,
-      "emerging_score": 0.5873,
-      "confidence": "high",
-      "evidence_type": "calculated",
-      "source_count": 2,
-      "sources": [
-        {
-          "source_id": "5391855478227422",
-          "organization": "IEEE Spectrum AI",
-          "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
-          "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
-          "publication_date": "2026-12-15",
-          "source_tier": 2
-        },
-        {
-          "source_id": "e62d867823c83e33",
-          "organization": "IEEE Spectrum AI",
-          "title": "New Data Center Demos an Energy-Saving Mode",
-          "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
-          "publication_date": "2026-12-09",
-          "source_tier": 2
         }
       ]
     },
@@ -148,12 +117,12 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 7.017543859649122,
+      "skill_share": 10.16949152542373,
       "share_change": null,
-      "emerging_score": 0.5285,
+      "emerging_score": 0.5871,
       "confidence": "medium",
       "evidence_type": "calculated",
-      "source_count": 4,
+      "source_count": 6,
       "sources": [
         {
           "source_id": "7d321100ff62c45c",
@@ -180,6 +149,22 @@
           "source_tier": 2
         },
         {
+          "source_id": "6167bc8c66181d9f",
+          "organization": "Bing",
+          "title": "What job seekers should do as employers prioritize critical thinking over AI skills",
+          "url": "https://13wham.com/news/nation-world/what-job-seekers-should-do-as-employers-prioritize-critical-thinking-over-ai-skills-lisa-palmer-trump-administration-artificial-intelligence-gallup-critical-thinking-communication-workplace-hiring-entry-level-employees",
+          "publication_date": "2026-12-08",
+          "source_tier": 4
+        },
+        {
+          "source_id": "8d4947a47c5308c1",
+          "organization": "Bing",
+          "title": "Employers ranked AI tool skills last of 8 in a Gallup survey of 2,500 hiring managers. Communication came first at 83%",
+          "url": "https://www.msn.com/en-us/technology/artificial-intelligence/employers-ranked-ai-tool-skills-last-of-8-in-a-gallup-survey-of-2-500-hiring-managers-communication-came-first-at-83/ar-AA2iXyq8",
+          "publication_date": "2026-12-06",
+          "source_tier": 4
+        },
+        {
           "source_id": "966f3c71d82475fd",
           "organization": "Bing",
           "title": "Recentering Human Skills in the AI Era: Employers Seek Critical Thinkers",
@@ -190,14 +175,45 @@
       ]
     },
     {
+      "skill_id": "collaboration",
+      "skill_name": "Collaboration",
+      "yoy_growth": null,
+      "mom_growth": null,
+      "rolling_12m_change": null,
+      "skill_share": 11.864406779661017,
+      "share_change": null,
+      "emerging_score": 0.5871,
+      "confidence": "high",
+      "evidence_type": "calculated",
+      "source_count": 2,
+      "sources": [
+        {
+          "source_id": "5391855478227422",
+          "organization": "IEEE Spectrum AI",
+          "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+          "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+          "publication_date": "2026-12-15",
+          "source_tier": 2
+        },
+        {
+          "source_id": "e62d867823c83e33",
+          "organization": "IEEE Spectrum AI",
+          "title": "New Data Center Demos an Energy-Saving Mode",
+          "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+          "publication_date": "2026-12-09",
+          "source_tier": 2
+        }
+      ]
+    },
+    {
       "skill_id": "creativity",
       "skill_name": "Creativity",
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 7.017543859649122,
+      "skill_share": 6.779661016949152,
       "share_change": null,
-      "emerging_score": 0.5148,
+      "emerging_score": 0.5146,
       "confidence": "high",
       "evidence_type": "calculated",
       "source_count": 2,
@@ -226,13 +242,21 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 5.263157894736842,
+      "skill_share": 6.779661016949152,
       "share_change": null,
-      "emerging_score": 0.4273,
+      "emerging_score": 0.5146,
       "confidence": "high",
       "evidence_type": "calculated",
-      "source_count": 1,
+      "source_count": 2,
       "sources": [
+        {
+          "source_id": "e0d399f65fa8d32e",
+          "organization": "arXiv CS.AI",
+          "title": "Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios",
+          "url": "https://arxiv.org/abs/2612.31562",
+          "publication_date": "2026-12-22",
+          "source_tier": 2
+        },
         {
           "source_id": "5391855478227422",
           "organization": "IEEE Spectrum AI",
@@ -249,9 +273,9 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 5.263157894736842,
+      "skill_share": 5.084745762711865,
       "share_change": null,
-      "emerging_score": 0.3323,
+      "emerging_score": 0.3321,
       "confidence": "low",
       "evidence_type": "calculated",
       "source_count": 3,
@@ -288,9 +312,9 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 3.508771929824561,
+      "skill_share": 3.389830508474576,
       "share_change": null,
-      "emerging_score": 0.3185,
+      "emerging_score": 0.3183,
       "confidence": "low",
       "evidence_type": "calculated",
       "source_count": 2,
@@ -319,19 +343,19 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 3.508771929824561,
+      "skill_share": 3.389830508474576,
       "share_change": null,
-      "emerging_score": 0.2748,
+      "emerging_score": 0.2446,
       "confidence": "low",
       "evidence_type": "calculated",
       "source_count": 2,
       "sources": [
         {
-          "source_id": "acf077b2d1300b60",
+          "source_id": "6167bc8c66181d9f",
           "organization": "Bing",
-          "title": "More Critical Thinking, Less Networking: How AI Reshaped Corporate Training Priorities in 2026",
-          "url": "https://finance.yahoo.com/technology/ai/articles/more-critical-thinking-less-networking-130000714.html",
-          "publication_date": "2026-12-17",
+          "title": "What job seekers should do as employers prioritize critical thinking over AI skills",
+          "url": "https://13wham.com/news/nation-world/what-job-seekers-should-do-as-employers-prioritize-critical-thinking-over-ai-skills-lisa-palmer-trump-administration-artificial-intelligence-gallup-critical-thinking-communication-workplace-hiring-entry-level-employees",
+          "publication_date": "2026-12-08",
           "source_tier": 4
         },
         {
@@ -350,9 +374,9 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 3.508771929824561,
+      "skill_share": 3.389830508474576,
       "share_change": null,
-      "emerging_score": 0.2115,
+      "emerging_score": 0.2113,
       "confidence": "medium",
       "evidence_type": "calculated",
       "source_count": 4,
@@ -397,9 +421,9 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 1.7543859649122806,
+      "skill_share": 1.694915254237288,
       "share_change": null,
-      "emerging_score": 0.1673,
+      "emerging_score": 0.1671,
       "confidence": "low",
       "evidence_type": "calculated",
       "source_count": 2,
@@ -456,7 +480,7 @@
       "series": [
         {
           "month": "2026-12",
-          "demand_index": 4.0
+          "demand_index": 6.0
         }
       ]
     },
@@ -464,12 +488,8 @@
       "skill": "Presentation",
       "series": [
         {
-          "month": "2026-11",
-          "demand_index": 2.0
-        },
-        {
           "month": "2026-12",
-          "demand_index": 11.0
+          "demand_index": 12.0
         }
       ]
     },
@@ -500,11 +520,11 @@
       "series": [
         {
           "month": "2026-11",
-          "demand_index": 2.0
+          "demand_index": 1.0
         },
         {
           "month": "2026-12",
-          "demand_index": 5.0
+          "demand_index": 6.0
         }
       ]
     },
@@ -535,7 +555,7 @@
       "series": [
         {
           "month": "2026-12",
-          "demand_index": 3.0
+          "demand_index": 4.0
         }
       ]
     }
@@ -543,43 +563,43 @@
   "industry_comparison": [
     {
       "industry": "general",
-      "count": 20,
-      "percentage": 35.1
+      "count": 24,
+      "percentage": 40.7
     },
     {
       "industry": "education",
-      "count": 14,
-      "percentage": 24.6
+      "count": 10,
+      "percentage": 16.9
     },
     {
       "industry": "technology",
       "count": 9,
-      "percentage": 15.8
+      "percentage": 15.3
     },
     {
       "industry": "government",
       "count": 6,
-      "percentage": 10.5
+      "percentage": 10.2
     },
     {
       "industry": "manufacturing",
-      "count": 4,
-      "percentage": 7.0
+      "count": 5,
+      "percentage": 8.5
+    },
+    {
+      "industry": "healthcare",
+      "count": 2,
+      "percentage": 3.4
     },
     {
       "industry": "finance",
       "count": 2,
-      "percentage": 3.5
+      "percentage": 3.4
     },
     {
       "industry": "retail",
       "count": 1,
-      "percentage": 1.8
-    },
-    {
-      "industry": "healthcare",
-      "count": 1,
-      "percentage": 1.8
+      "percentage": 1.7
     }
   ],
   "new_skills_detected": [],
@@ -744,11 +764,11 @@
       ]
     },
     {
-      "source_id": "7ae39b5fe8c67aeb",
+      "source_id": "32f37b8b619a8412",
       "organization": "arXiv CS.AI",
-      "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
-      "url": "https://arxiv.org/abs/2612.29693",
-      "publication_date": "2026-12-21",
+      "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
+      "url": "https://arxiv.org/abs/2612.31455",
+      "publication_date": "2026-12-22",
       "source_tier": 2,
       "skills": [
         "Presentation"
@@ -790,6 +810,28 @@
       ]
     },
     {
+      "source_id": "e0d399f65fa8d32e",
+      "organization": "arXiv CS.AI",
+      "title": "Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios",
+      "url": "https://arxiv.org/abs/2612.31562",
+      "publication_date": "2026-12-22",
+      "source_tier": 2,
+      "skills": [
+        "Decision-Making"
+      ]
+    },
+    {
+      "source_id": "3a0f6ed75370fef7",
+      "organization": "arXiv CS.AI",
+      "title": "Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures",
+      "url": "https://arxiv.org/abs/2612.31537",
+      "publication_date": "2026-12-22",
+      "source_tier": 2,
+      "skills": [
+        "Presentation"
+      ]
+    },
+    {
       "source_id": "cfb0060db23c5101",
       "organization": "IEEE Spectrum AI",
       "title": "The Proof That Shook Mathematics",
@@ -798,17 +840,6 @@
       "source_tier": 2,
       "skills": [
         "Creativity"
-      ]
-    },
-    {
-      "source_id": "f1d5cd7c2f5446f7",
-      "organization": "IEEE Spectrum AI",
-      "title": "Why Does Voice AI Still Struggle With Kenyans\u2019 Speech?",
-      "url": "https://spectrum.ieee.org/swahili-speech-recognition",
-      "publication_date": "2026-11-24",
-      "source_tier": 2,
-      "skills": [
-        "Presentation"
       ]
     },
     {
@@ -868,6 +899,17 @@
       ]
     },
     {
+      "source_id": "8d4947a47c5308c1",
+      "organization": "Bing",
+      "title": "Employers ranked AI tool skills last of 8 in a Gallup survey of 2,500 hiring managers. Communication came first at 83%",
+      "url": "https://www.msn.com/en-us/technology/artificial-intelligence/employers-ranked-ai-tool-skills-last-of-8-in-a-gallup-survey-of-2-500-hiring-managers-communication-came-first-at-83/ar-AA2iXyq8",
+      "publication_date": "2026-12-06",
+      "source_tier": 4,
+      "skills": [
+        "Communication"
+      ]
+    },
+    {
       "source_id": "3de7d5c5b5e3473d",
       "organization": "Bing",
       "title": "From AI literacy to creative thinking: Top skills employers will value in 2027, according to WEF report",
@@ -881,14 +923,14 @@
       ]
     },
     {
-      "source_id": "acf077b2d1300b60",
+      "source_id": "86990bcda6e668d9",
       "organization": "Bing",
-      "title": "More Critical Thinking, Less Networking: How AI Reshaped Corporate Training Priorities in 2026",
-      "url": "https://finance.yahoo.com/technology/ai/articles/more-critical-thinking-less-networking-130000714.html",
-      "publication_date": "2026-12-17",
+      "title": "How AI Is Redefining Human Skills And Leadership At Work",
+      "url": "https://www.forbes.com/sites/dianehamilton/2026/12/06/how-ai-is-redefining-human-skills-and-leadership-at-work/",
+      "publication_date": "2026-12-05",
       "source_tier": 4,
       "skills": [
-        "Critical Thinking"
+        "Leadership"
       ]
     },
     {
@@ -915,14 +957,15 @@
       ]
     },
     {
-      "source_id": "74af4c29cbea93d6",
+      "source_id": "6167bc8c66181d9f",
       "organization": "Bing",
-      "title": "The AI Training Crisis Is Becoming A Leadership Failure",
-      "url": "https://www.forbes.com/sites/michaeledmondson/2026/11/24/the-ai-training-crisis-is-becoming-a-leadership-failure/",
-      "publication_date": "2026-11-23",
+      "title": "What job seekers should do as employers prioritize critical thinking over AI skills",
+      "url": "https://13wham.com/news/nation-world/what-job-seekers-should-do-as-employers-prioritize-critical-thinking-over-ai-skills-lisa-palmer-trump-administration-artificial-intelligence-gallup-critical-thinking-communication-workplace-hiring-entry-level-employees",
+      "publication_date": "2026-12-08",
       "source_tier": 4,
       "skills": [
-        "Leadership"
+        "Communication",
+        "Critical Thinking"
       ]
     }
   ]
