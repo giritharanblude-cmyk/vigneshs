@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-22T19:59:30.634995",
+  "generated_at": "2026-12-23T19:42:20.470370",
   "total_skills": 31,
-  "emerging_skills": 6,
+  "emerging_skills": 4,
   "increasing_skills": 8,
-  "declining_skills": 3,
-  "new_evidence_items": 50,
-  "sources_analyzed": 121,
+  "declining_skills": 2,
+  "new_evidence_items": 48,
+  "sources_analyzed": 119,
   "industries_tracked": 8,
   "countries_tracked": 2,
   "trends": [
@@ -15,27 +15,35 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 20.33898305084746,
+      "skill_share": 24.561403508771928,
       "share_change": null,
-      "emerging_score": 0.6925,
+      "emerging_score": 0.7077,
       "confidence": "medium",
       "evidence_type": "calculated",
-      "source_count": 5,
+      "source_count": 6,
       "sources": [
         {
-          "source_id": "32f37b8b619a8412",
+          "source_id": "ac339d6f3fe0cfa1",
           "organization": "arXiv CS.AI",
-          "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
-          "url": "https://arxiv.org/abs/2612.31455",
-          "publication_date": "2026-12-22",
+          "title": "HERMES: A Pre-trained Foundation Model for Intraday Forecasting",
+          "url": "https://arxiv.org/abs/2612.35709",
+          "publication_date": "2026-12-23",
           "source_tier": 2
         },
         {
-          "source_id": "3a0f6ed75370fef7",
+          "source_id": "b37a3de86559fd1c",
           "organization": "arXiv CS.AI",
-          "title": "Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures",
-          "url": "https://arxiv.org/abs/2612.31537",
-          "publication_date": "2026-12-22",
+          "title": "BRIDGE: Brain Regional Identity-Guided Expert Routing for Adaptive Graph Learning with Large Language Models",
+          "url": "https://arxiv.org/abs/2612.35823",
+          "publication_date": "2026-12-23",
+          "source_tier": 2
+        },
+        {
+          "source_id": "dbc08435f210454c",
+          "organization": "arXiv CS.AI",
+          "title": "Think in Language, Act in Code: Searching Programmatic Policies via Natural Language",
+          "url": "https://arxiv.org/abs/2612.35844",
+          "publication_date": "2026-12-23",
           "source_tier": 2
         },
         {
@@ -70,12 +78,12 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 11.864406779661017,
+      "skill_share": 14.035087719298245,
       "share_change": null,
-      "emerging_score": 0.6676,
+      "emerging_score": 0.6725,
       "confidence": "medium",
       "evidence_type": "calculated",
-      "source_count": 4,
+      "source_count": 5,
       "sources": [
         {
           "source_id": "563f29ea9cd23cee",
@@ -108,68 +116,13 @@
           "url": "https://www.forbes.com/sites/dianehamilton/2026/12/06/how-ai-is-redefining-human-skills-and-leadership-at-work/",
           "publication_date": "2026-12-05",
           "source_tier": 4
-        }
-      ]
-    },
-    {
-      "skill_id": "communication",
-      "skill_name": "Communication",
-      "yoy_growth": null,
-      "mom_growth": null,
-      "rolling_12m_change": null,
-      "skill_share": 10.16949152542373,
-      "share_change": null,
-      "emerging_score": 0.5871,
-      "confidence": "medium",
-      "evidence_type": "calculated",
-      "source_count": 6,
-      "sources": [
-        {
-          "source_id": "7d321100ff62c45c",
-          "organization": "World Bank",
-          "title": "World Bank Open Data \u2014 services_employment_share (SL.SRV.EMPL.ZS)",
-          "url": "https://data.worldbank.org/indicator/SL.SRV.EMPL.ZS",
-          "publication_date": "2025-12-01",
-          "source_tier": 1
         },
         {
-          "source_id": "e4a4fe2c007b585b",
-          "organization": "IEEE Spectrum AI",
-          "title": "Chinese Startup Builds AI Micro-Models for 2G Phones, Small Robots",
-          "url": "https://spectrum.ieee.org/tiny-ai-models-china-startup",
-          "publication_date": "2026-12-15",
-          "source_tier": 2
-        },
-        {
-          "source_id": "78d26a63aaff1b96",
-          "organization": "IEEE Spectrum AI",
-          "title": "Humans Have Rights. Machines Do Not.",
-          "url": "https://spectrum.ieee.org/human-vs-machine-rights",
-          "publication_date": "2026-12-11",
-          "source_tier": 2
-        },
-        {
-          "source_id": "6167bc8c66181d9f",
+          "source_id": "74af4c29cbea93d6",
           "organization": "Bing",
-          "title": "What job seekers should do as employers prioritize critical thinking over AI skills",
-          "url": "https://13wham.com/news/nation-world/what-job-seekers-should-do-as-employers-prioritize-critical-thinking-over-ai-skills-lisa-palmer-trump-administration-artificial-intelligence-gallup-critical-thinking-communication-workplace-hiring-entry-level-employees",
-          "publication_date": "2026-12-08",
-          "source_tier": 4
-        },
-        {
-          "source_id": "8d4947a47c5308c1",
-          "organization": "Bing",
-          "title": "Employers ranked AI tool skills last of 8 in a Gallup survey of 2,500 hiring managers. Communication came first at 83%",
-          "url": "https://www.msn.com/en-us/technology/artificial-intelligence/employers-ranked-ai-tool-skills-last-of-8-in-a-gallup-survey-of-2-500-hiring-managers-communication-came-first-at-83/ar-AA2iXyq8",
-          "publication_date": "2026-12-06",
-          "source_tier": 4
-        },
-        {
-          "source_id": "966f3c71d82475fd",
-          "organization": "Bing",
-          "title": "Recentering Human Skills in the AI Era: Employers Seek Critical Thinkers",
-          "url": "https://www.thehrdigest.com/recentering-human-skills-in-the-ai-era-employers-seek-critical-thinkers/",
-          "publication_date": "2026-12-03",
+          "title": "The AI Training Crisis Is Becoming A Leadership Failure",
+          "url": "https://www.forbes.com/sites/michaeledmondson/2026/11/24/the-ai-training-crisis-is-becoming-a-leadership-failure/",
+          "publication_date": "2026-11-23",
           "source_tier": 4
         }
       ]
@@ -180,9 +133,9 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 11.864406779661017,
+      "skill_share": 12.280701754385964,
       "share_change": null,
-      "emerging_score": 0.5871,
+      "emerging_score": 0.587,
       "confidence": "high",
       "evidence_type": "calculated",
       "source_count": 2,
@@ -211,9 +164,9 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 6.779661016949152,
+      "skill_share": 7.017543859649122,
       "share_change": null,
-      "emerging_score": 0.5146,
+      "emerging_score": 0.5145,
       "confidence": "high",
       "evidence_type": "calculated",
       "source_count": 2,
@@ -237,26 +190,65 @@
       ]
     },
     {
+      "skill_id": "communication",
+      "skill_name": "Communication",
+      "yoy_growth": null,
+      "mom_growth": null,
+      "rolling_12m_change": null,
+      "skill_share": 7.017543859649122,
+      "share_change": null,
+      "emerging_score": 0.4982,
+      "confidence": "medium",
+      "evidence_type": "calculated",
+      "source_count": 4,
+      "sources": [
+        {
+          "source_id": "7d321100ff62c45c",
+          "organization": "World Bank",
+          "title": "World Bank Open Data \u2014 services_employment_share (SL.SRV.EMPL.ZS)",
+          "url": "https://data.worldbank.org/indicator/SL.SRV.EMPL.ZS",
+          "publication_date": "2025-12-01",
+          "source_tier": 1
+        },
+        {
+          "source_id": "e4a4fe2c007b585b",
+          "organization": "IEEE Spectrum AI",
+          "title": "Chinese Startup Builds AI Micro-Models for 2G Phones, Small Robots",
+          "url": "https://spectrum.ieee.org/tiny-ai-models-china-startup",
+          "publication_date": "2026-12-15",
+          "source_tier": 2
+        },
+        {
+          "source_id": "78d26a63aaff1b96",
+          "organization": "IEEE Spectrum AI",
+          "title": "Humans Have Rights. Machines Do Not.",
+          "url": "https://spectrum.ieee.org/human-vs-machine-rights",
+          "publication_date": "2026-12-11",
+          "source_tier": 2
+        },
+        {
+          "source_id": "8d4947a47c5308c1",
+          "organization": "Bing",
+          "title": "Employers ranked AI tool skills last of 8 in a Gallup survey of 2,500 hiring managers. Communication came first at 83%",
+          "url": "https://www.msn.com/en-us/technology/artificial-intelligence/employers-ranked-ai-tool-skills-last-of-8-in-a-gallup-survey-of-2-500-hiring-managers-communication-came-first-at-83/ar-AA2iXyq8",
+          "publication_date": "2026-12-06",
+          "source_tier": 4
+        }
+      ]
+    },
+    {
       "skill_id": "decision_making",
       "skill_name": "Decision-Making",
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 6.779661016949152,
+      "skill_share": 5.263157894736842,
       "share_change": null,
-      "emerging_score": 0.5146,
+      "emerging_score": 0.427,
       "confidence": "high",
       "evidence_type": "calculated",
-      "source_count": 2,
+      "source_count": 1,
       "sources": [
-        {
-          "source_id": "e0d399f65fa8d32e",
-          "organization": "arXiv CS.AI",
-          "title": "Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios",
-          "url": "https://arxiv.org/abs/2612.31562",
-          "publication_date": "2026-12-22",
-          "source_tier": 2
-        },
         {
           "source_id": "5391855478227422",
           "organization": "IEEE Spectrum AI",
@@ -273,9 +265,9 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 5.084745762711865,
+      "skill_share": 5.263157894736842,
       "share_change": null,
-      "emerging_score": 0.3321,
+      "emerging_score": 0.332,
       "confidence": "low",
       "evidence_type": "calculated",
       "source_count": 3,
@@ -312,9 +304,9 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 3.389830508474576,
+      "skill_share": 3.508771929824561,
       "share_change": null,
-      "emerging_score": 0.3183,
+      "emerging_score": 0.3182,
       "confidence": "low",
       "evidence_type": "calculated",
       "source_count": 2,
@@ -338,45 +330,14 @@
       ]
     },
     {
-      "skill_id": "critical_thinking",
-      "skill_name": "Critical Thinking",
-      "yoy_growth": null,
-      "mom_growth": null,
-      "rolling_12m_change": null,
-      "skill_share": 3.389830508474576,
-      "share_change": null,
-      "emerging_score": 0.2446,
-      "confidence": "low",
-      "evidence_type": "calculated",
-      "source_count": 2,
-      "sources": [
-        {
-          "source_id": "6167bc8c66181d9f",
-          "organization": "Bing",
-          "title": "What job seekers should do as employers prioritize critical thinking over AI skills",
-          "url": "https://13wham.com/news/nation-world/what-job-seekers-should-do-as-employers-prioritize-critical-thinking-over-ai-skills-lisa-palmer-trump-administration-artificial-intelligence-gallup-critical-thinking-communication-workplace-hiring-entry-level-employees",
-          "publication_date": "2026-12-08",
-          "source_tier": 4
-        },
-        {
-          "source_id": "966f3c71d82475fd",
-          "organization": "Bing",
-          "title": "Recentering Human Skills in the AI Era: Employers Seek Critical Thinkers",
-          "url": "https://www.thehrdigest.com/recentering-human-skills-in-the-ai-era-employers-seek-critical-thinkers/",
-          "publication_date": "2026-12-03",
-          "source_tier": 4
-        }
-      ]
-    },
-    {
       "skill_id": "adaptability",
       "skill_name": "Adaptability",
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 3.389830508474576,
+      "skill_share": 3.508771929824561,
       "share_change": null,
-      "emerging_score": 0.2113,
+      "emerging_score": 0.2112,
       "confidence": "medium",
       "evidence_type": "calculated",
       "source_count": 4,
@@ -421,9 +382,9 @@
       "yoy_growth": null,
       "mom_growth": null,
       "rolling_12m_change": null,
-      "skill_share": 1.694915254237288,
+      "skill_share": 1.7543859649122806,
       "share_change": null,
-      "emerging_score": 0.1671,
+      "emerging_score": 0.167,
       "confidence": "low",
       "evidence_type": "calculated",
       "source_count": 2,
@@ -458,15 +419,6 @@
       ]
     },
     {
-      "skill": "Critical Thinking",
-      "series": [
-        {
-          "month": "2026-12",
-          "demand_index": 2.0
-        }
-      ]
-    },
-    {
       "skill": "Analytical Thinking",
       "series": [
         {
@@ -480,7 +432,7 @@
       "series": [
         {
           "month": "2026-12",
-          "demand_index": 6.0
+          "demand_index": 4.0
         }
       ]
     },
@@ -489,7 +441,7 @@
       "series": [
         {
           "month": "2026-12",
-          "demand_index": 12.0
+          "demand_index": 14.0
         }
       ]
     },
@@ -520,7 +472,7 @@
       "series": [
         {
           "month": "2026-11",
-          "demand_index": 1.0
+          "demand_index": 2.0
         },
         {
           "month": "2026-12",
@@ -555,7 +507,7 @@
       "series": [
         {
           "month": "2026-12",
-          "demand_index": 4.0
+          "demand_index": 3.0
         }
       ]
     }
@@ -563,43 +515,43 @@
   "industry_comparison": [
     {
       "industry": "general",
-      "count": 24,
-      "percentage": 40.7
+      "count": 20,
+      "percentage": 35.1
     },
     {
       "industry": "education",
-      "count": 10,
-      "percentage": 16.9
+      "count": 13,
+      "percentage": 22.8
     },
     {
       "industry": "technology",
       "count": 9,
-      "percentage": 15.3
+      "percentage": 15.8
     },
     {
       "industry": "government",
-      "count": 6,
-      "percentage": 10.2
+      "count": 7,
+      "percentage": 12.3
     },
     {
       "industry": "manufacturing",
-      "count": 5,
-      "percentage": 8.5
-    },
-    {
-      "industry": "healthcare",
-      "count": 2,
-      "percentage": 3.4
+      "count": 4,
+      "percentage": 7.0
     },
     {
       "industry": "finance",
       "count": 2,
-      "percentage": 3.4
+      "percentage": 3.5
     },
     {
       "industry": "retail",
       "count": 1,
-      "percentage": 1.7
+      "percentage": 1.8
+    },
+    {
+      "industry": "healthcare",
+      "count": 1,
+      "percentage": 1.8
     }
   ],
   "new_skills_detected": [],
@@ -742,6 +694,17 @@
       ]
     },
     {
+      "source_id": "b37a3de86559fd1c",
+      "organization": "arXiv CS.AI",
+      "title": "BRIDGE: Brain Regional Identity-Guided Expert Routing for Adaptive Graph Learning with Large Language Models",
+      "url": "https://arxiv.org/abs/2612.35823",
+      "publication_date": "2026-12-23",
+      "source_tier": 2,
+      "skills": [
+        "Presentation"
+      ]
+    },
+    {
       "source_id": "b633ed930eb3b6af",
       "organization": "IEEE Spectrum AI",
       "title": "Brazil Bets on Building Its Own AI Capabilities",
@@ -764,11 +727,11 @@
       ]
     },
     {
-      "source_id": "32f37b8b619a8412",
+      "source_id": "ac339d6f3fe0cfa1",
       "organization": "arXiv CS.AI",
-      "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
-      "url": "https://arxiv.org/abs/2612.31455",
-      "publication_date": "2026-12-22",
+      "title": "HERMES: A Pre-trained Foundation Model for Intraday Forecasting",
+      "url": "https://arxiv.org/abs/2612.35709",
+      "publication_date": "2026-12-23",
       "source_tier": 2,
       "skills": [
         "Presentation"
@@ -810,28 +773,6 @@
       ]
     },
     {
-      "source_id": "e0d399f65fa8d32e",
-      "organization": "arXiv CS.AI",
-      "title": "Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios",
-      "url": "https://arxiv.org/abs/2612.31562",
-      "publication_date": "2026-12-22",
-      "source_tier": 2,
-      "skills": [
-        "Decision-Making"
-      ]
-    },
-    {
-      "source_id": "3a0f6ed75370fef7",
-      "organization": "arXiv CS.AI",
-      "title": "Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures",
-      "url": "https://arxiv.org/abs/2612.31537",
-      "publication_date": "2026-12-22",
-      "source_tier": 2,
-      "skills": [
-        "Presentation"
-      ]
-    },
-    {
       "source_id": "cfb0060db23c5101",
       "organization": "IEEE Spectrum AI",
       "title": "The Proof That Shook Mathematics",
@@ -840,6 +781,17 @@
       "source_tier": 2,
       "skills": [
         "Creativity"
+      ]
+    },
+    {
+      "source_id": "dbc08435f210454c",
+      "organization": "arXiv CS.AI",
+      "title": "Think in Language, Act in Code: Searching Programmatic Policies via Natural Language",
+      "url": "https://arxiv.org/abs/2612.35844",
+      "publication_date": "2026-12-23",
+      "source_tier": 2,
+      "skills": [
+        "Presentation"
       ]
     },
     {
@@ -934,18 +886,6 @@
       ]
     },
     {
-      "source_id": "966f3c71d82475fd",
-      "organization": "Bing",
-      "title": "Recentering Human Skills in the AI Era: Employers Seek Critical Thinkers",
-      "url": "https://www.thehrdigest.com/recentering-human-skills-in-the-ai-era-employers-seek-critical-thinkers/",
-      "publication_date": "2026-12-03",
-      "source_tier": 4,
-      "skills": [
-        "Communication",
-        "Critical Thinking"
-      ]
-    },
-    {
       "source_id": "5bb9901b400dcdf6",
       "organization": "Bing",
       "title": "The AI Skills Gap Is Becoming A Leadership Failure",
@@ -957,15 +897,14 @@
       ]
     },
     {
-      "source_id": "6167bc8c66181d9f",
+      "source_id": "74af4c29cbea93d6",
       "organization": "Bing",
-      "title": "What job seekers should do as employers prioritize critical thinking over AI skills",
-      "url": "https://13wham.com/news/nation-world/what-job-seekers-should-do-as-employers-prioritize-critical-thinking-over-ai-skills-lisa-palmer-trump-administration-artificial-intelligence-gallup-critical-thinking-communication-workplace-hiring-entry-level-employees",
-      "publication_date": "2026-12-08",
+      "title": "The AI Training Crisis Is Becoming A Leadership Failure",
+      "url": "https://www.forbes.com/sites/michaeledmondson/2026/11/24/the-ai-training-crisis-is-becoming-a-leadership-failure/",
+      "publication_date": "2026-11-23",
       "source_tier": 4,
       "skills": [
-        "Communication",
-        "Critical Thinking"
+        "Leadership"
       ]
     }
   ]
